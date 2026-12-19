@@ -1,0 +1,61 @@
+{
+  "name": "Unshaded Hologram",
+  "shader": "c0a1b2c3d4e5f60718293a4b5c6d7e21",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.8,
+    0.8,
+    0.8,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.5,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "emissiveMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false,
+  "graphProps": {
+    "_Color": [
+      0.16,
+      0.82,
+      1.0,
+      1
+    ],
+    "_Intensity": [
+      2.4,
+      0,
+      0,
+      0
+    ],
+    "_ScanSpeed": [
+      3.0,
+      0,
+      0,
+      0
+    ],
+    "_ScanDensity": [
+      26.0,
+      0,
+      0,
+      0
+    ]
+  }
+}

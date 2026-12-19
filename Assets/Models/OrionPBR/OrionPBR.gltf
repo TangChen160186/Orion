@@ -1,0 +1,443 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "Orion Tools/gen_pbr_assets.py"
+ },
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "OrionPBR",
+   "nodes": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Sphere",
+   "mesh": 0,
+   "translation": [
+    -0.15,
+    1.08,
+    0.25
+   ],
+   "rotation": [
+    0.0,
+    0.130526,
+    0.0,
+    0.991445
+   ]
+  },
+  {
+   "name": "Core",
+   "mesh": 1,
+   "translation": [
+    -2.15,
+    0.62,
+    0.35
+   ],
+   "rotation": [
+    0.069756,
+    0.173648,
+    0.0,
+    0.982232
+   ],
+   "scale": [
+    0.82,
+    0.82,
+    0.82
+   ]
+  },
+  {
+   "name": "HoloPanel",
+   "mesh": 2,
+   "translation": [
+    2.1,
+    1.35,
+    0.45
+   ],
+   "rotation": [
+    0.0,
+    -0.241922,
+    0.0,
+    0.970296
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Sphere",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    }
+   ]
+  },
+  {
+   "name": "Cube",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1,
+     "mode": 4
+    }
+   ]
+  },
+  {
+   "name": "Panel",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2,
+     "mode": 4
+    }
+   ]
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  },
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 33071,
+   "wrapT": 33071
+  }
+ ],
+ "images": [
+  {
+   "name": "Albedo",
+   "uri": "Albedo.png"
+  },
+  {
+   "name": "Normal",
+   "uri": "Normal.png"
+  },
+  {
+   "name": "ORM",
+   "uri": "ORM.png"
+  },
+  {
+   "name": "Emissive",
+   "uri": "Emissive.png"
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "materials": [
+  {
+   "name": "AnodizedAlloy",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   },
+   "normalTexture": {
+    "index": 1,
+    "scale": 1.0
+   },
+   "occlusionTexture": {
+    "index": 2,
+    "strength": 1.0
+   },
+   "emissiveTexture": {
+    "index": 3
+   },
+   "emissiveFactor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "extensions": {
+    "KHR_materials_emissive_strength": {
+     "emissiveStrength": 2.4
+    }
+   }
+  },
+  {
+   "name": "BrushedCopper",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.95,
+     0.6,
+     0.48,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.72,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   },
+   "occlusionTexture": {
+    "index": 2,
+    "strength": 0.85
+   }
+  },
+  {
+   "name": "HoloPanel",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.18,
+     0.7,
+     1.0,
+     0.3
+    ],
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.22
+   },
+   "alphaMode": "BLEND",
+   "doubleSided": true,
+   "emissiveTexture": {
+    "index": 3
+   },
+   "emissiveFactor": [
+    0.22,
+    0.78,
+    1.0
+   ],
+   "extensions": {
+    "KHR_materials_emissive_strength": {
+     "emissiveStrength": 2.8
+    }
+   }
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1653,
+   "type": "VEC3",
+   "min": [
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "max": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1653,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1653,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 9408,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 24,
+   "type": "VEC3",
+   "min": [
+    -0.550000011920929,
+    -0.550000011920929,
+    -0.550000011920929
+   ],
+   "max": [
+    0.550000011920929,
+    0.550000011920929,
+    0.550000011920929
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 24,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 24,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3",
+   "min": [
+    -1.149999976158142,
+    -0.625,
+    0.0
+   ],
+   "max": [
+    1.149999976158142,
+    0.625,
+    0.0
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 4,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 6,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 19836,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 19836,
+   "byteLength": 19836,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 39672,
+   "byteLength": 13224,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 52896,
+   "byteLength": 18816,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 71712,
+   "byteLength": 288,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72000,
+   "byteLength": 288,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72288,
+   "byteLength": 192,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72480,
+   "byteLength": 72,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72552,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72600,
+   "byteLength": 48,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72648,
+   "byteLength": 32,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 72680,
+   "byteLength": 12,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 72692,
+   "uri": "OrionPBR.bin"
+  }
+ ]
+}

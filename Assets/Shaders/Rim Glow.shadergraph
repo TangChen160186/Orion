@@ -1,0 +1,618 @@
+{
+  "name": "Rim Glow",
+  "version": 1,
+  "shaderType": "spatial",
+  "nextNodeId": 33,
+  "properties": [
+    {
+      "name": "_BaseColor",
+      "display": "Base Color",
+      "type": "Color",
+      "float": 0,
+      "min": 0,
+      "max": 1,
+      "color": [
+        0.3,
+        0.36,
+        0.48,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_MainTex",
+      "display": "Main Tex",
+      "type": "Texture2D",
+      "float": 0,
+      "min": 0,
+      "max": 1,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_Metallic",
+      "display": "Metallic",
+      "type": "Float",
+      "float": 0.25,
+      "min": 0,
+      "max": 1,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_Smoothness",
+      "display": "Smoothness",
+      "type": "Float",
+      "float": 0.72,
+      "min": 0,
+      "max": 1,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_RimColor",
+      "display": "Rim Color",
+      "type": "Color",
+      "float": 0,
+      "min": 0,
+      "max": 1,
+      "color": [
+        0.25,
+        0.78,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_RimPower",
+      "display": "Rim Power",
+      "type": "Float",
+      "float": 2.6,
+      "min": 0.5,
+      "max": 8,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_PulseSpeed",
+      "display": "Pulse Speed",
+      "type": "Float",
+      "float": 2.4,
+      "min": 0,
+      "max": 10,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_PulseAmount",
+      "display": "Pulse Amount",
+      "type": "Float",
+      "float": 0.65,
+      "min": 0,
+      "max": 2,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_WaveAmount",
+      "display": "Wave Amount",
+      "type": "Float",
+      "float": 0.02,
+      "min": 0,
+      "max": 0.25,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": 3,
+      "type": "property",
+      "stage": "fragment",
+      "x": -189,
+      "y": 95,
+      "params": {
+        "prop": "_Metallic"
+      }
+    },
+    {
+      "id": 4,
+      "type": "property",
+      "stage": "fragment",
+      "x": -189,
+      "y": 155,
+      "params": {
+        "prop": "_Smoothness"
+      }
+    },
+    {
+      "id": 5,
+      "type": "property",
+      "stage": "fragment",
+      "x": -189,
+      "y": 215,
+      "params": {
+        "prop": "_RimColor"
+      }
+    },
+    {
+      "id": 6,
+      "type": "property",
+      "stage": "fragment",
+      "x": -189,
+      "y": 275,
+      "params": {
+        "prop": "_RimPower"
+      }
+    },
+    {
+      "id": 7,
+      "type": "fresnel",
+      "stage": "fragment",
+      "x": -189,
+      "y": 335,
+      "params": {}
+    },
+    {
+      "id": 8,
+      "type": "time",
+      "stage": "fragment",
+      "x": -189,
+      "y": 440,
+      "params": {}
+    },
+    {
+      "id": 9,
+      "type": "property",
+      "stage": "fragment",
+      "x": -189,
+      "y": 500,
+      "params": {
+        "prop": "_PulseSpeed"
+      }
+    },
+    {
+      "id": 10,
+      "type": "property",
+      "stage": "fragment",
+      "x": -189,
+      "y": 560,
+      "params": {
+        "prop": "_PulseAmount"
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 16,
+      "y": 450,
+      "params": {}
+    },
+    {
+      "id": 15,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 16,
+      "y": 540,
+      "params": {
+        "value": 0.75
+      }
+    },
+    {
+      "id": 21,
+      "type": "property",
+      "stage": "vertex",
+      "x": 20,
+      "y": 54,
+      "params": {
+        "prop": "_PulseSpeed"
+      }
+    },
+    {
+      "id": 24,
+      "type": "property",
+      "stage": "vertex",
+      "x": 20,
+      "y": 134,
+      "params": {
+        "prop": "_WaveAmount"
+      }
+    },
+    {
+      "id": 26,
+      "type": "vertex_normal",
+      "stage": "vertex",
+      "x": 20,
+      "y": 214,
+      "params": {}
+    },
+    {
+      "id": 28,
+      "type": "vertex_position",
+      "stage": "vertex",
+      "x": 20,
+      "y": 294,
+      "params": {}
+    },
+    {
+      "id": 18,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 236,
+      "y": 272,
+      "params": {}
+    },
+    {
+      "id": 13,
+      "type": "sin",
+      "stage": "fragment",
+      "x": 256,
+      "y": 460,
+      "params": {}
+    },
+    {
+      "id": 14,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 268,
+      "y": 548,
+      "params": {}
+    },
+    {
+      "id": 16,
+      "type": "add",
+      "stage": "fragment",
+      "x": 596,
+      "y": 460,
+      "params": {}
+    },
+    {
+      "id": 27,
+      "type": "multiply",
+      "stage": "vertex",
+      "x": 290,
+      "y": 260,
+      "params": {}
+    },
+    {
+      "id": 29,
+      "type": "add",
+      "stage": "vertex",
+      "x": 570,
+      "y": 260,
+      "params": {}
+    },
+    {
+      "id": 23,
+      "type": "sin",
+      "stage": "vertex",
+      "x": 522,
+      "y": -24,
+      "params": {}
+    },
+    {
+      "id": 22,
+      "type": "multiply",
+      "stage": "vertex",
+      "x": 306,
+      "y": -44,
+      "params": {}
+    },
+    {
+      "id": 25,
+      "type": "multiply",
+      "stage": "vertex",
+      "x": 634,
+      "y": 108,
+      "params": {}
+    },
+    {
+      "id": 20,
+      "type": "time",
+      "stage": "vertex",
+      "x": 20,
+      "y": -16,
+      "params": {}
+    },
+    {
+      "id": 1,
+      "type": "property",
+      "stage": "fragment",
+      "x": -184,
+      "y": -116,
+      "params": {
+        "prop": "_BaseColor"
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 12,
+      "y": 284,
+      "params": {}
+    },
+    {
+      "id": 2,
+      "type": "sample_tex",
+      "stage": "fragment",
+      "x": -192,
+      "y": -76,
+      "params": {
+        "tex": "_MainTex"
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 48,
+      "y": -60,
+      "params": {}
+    },
+    {
+      "id": 32,
+      "type": "light_master",
+      "stage": "light",
+      "x": 528,
+      "y": 32,
+      "params": {}
+    },
+    {
+      "id": 0,
+      "type": "master",
+      "stage": "fragment",
+      "x": 792,
+      "y": 52,
+      "params": {}
+    },
+    {
+      "id": 19,
+      "type": "vertex_master",
+      "stage": "vertex",
+      "x": 880,
+      "y": -12,
+      "params": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 0
+    },
+    {
+      "from": 2,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 1
+    },
+    {
+      "from": 11,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    },
+    {
+      "from": 8,
+      "fromPort": 0,
+      "to": 12,
+      "toPort": 0
+    },
+    {
+      "from": 9,
+      "fromPort": 0,
+      "to": 12,
+      "toPort": 1
+    },
+    {
+      "from": 12,
+      "fromPort": 0,
+      "to": 13,
+      "toPort": 0
+    },
+    {
+      "from": 13,
+      "fromPort": 0,
+      "to": 14,
+      "toPort": 0
+    },
+    {
+      "from": 10,
+      "fromPort": 0,
+      "to": 14,
+      "toPort": 1
+    },
+    {
+      "from": 14,
+      "fromPort": 0,
+      "to": 16,
+      "toPort": 0
+    },
+    {
+      "from": 15,
+      "fromPort": 0,
+      "to": 16,
+      "toPort": 1
+    },
+    {
+      "from": 6,
+      "fromPort": 0,
+      "to": 7,
+      "toPort": 2
+    },
+    {
+      "from": 7,
+      "fromPort": 0,
+      "to": 17,
+      "toPort": 0
+    },
+    {
+      "from": 5,
+      "fromPort": 0,
+      "to": 17,
+      "toPort": 1
+    },
+    {
+      "from": 17,
+      "fromPort": 0,
+      "to": 18,
+      "toPort": 0
+    },
+    {
+      "from": 16,
+      "fromPort": 0,
+      "to": 18,
+      "toPort": 1
+    },
+    {
+      "from": 18,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 5
+    },
+    {
+      "from": 3,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 2
+    },
+    {
+      "from": 4,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 3
+    },
+    {
+      "from": 2,
+      "fromPort": 4,
+      "to": 0,
+      "toPort": 1
+    },
+    {
+      "from": 20,
+      "fromPort": 0,
+      "to": 22,
+      "toPort": 0
+    },
+    {
+      "from": 21,
+      "fromPort": 0,
+      "to": 22,
+      "toPort": 1
+    },
+    {
+      "from": 22,
+      "fromPort": 0,
+      "to": 23,
+      "toPort": 0
+    },
+    {
+      "from": 23,
+      "fromPort": 0,
+      "to": 25,
+      "toPort": 0
+    },
+    {
+      "from": 24,
+      "fromPort": 0,
+      "to": 25,
+      "toPort": 1
+    },
+    {
+      "from": 26,
+      "fromPort": 0,
+      "to": 27,
+      "toPort": 0
+    },
+    {
+      "from": 25,
+      "fromPort": 0,
+      "to": 27,
+      "toPort": 1
+    },
+    {
+      "from": 28,
+      "fromPort": 0,
+      "to": 29,
+      "toPort": 0
+    },
+    {
+      "from": 27,
+      "fromPort": 0,
+      "to": 29,
+      "toPort": 1
+    },
+    {
+      "from": 29,
+      "fromPort": 0,
+      "to": 19,
+      "toPort": 0
+    }
+  ]
+}

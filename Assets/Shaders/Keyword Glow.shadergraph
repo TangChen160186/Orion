@@ -1,0 +1,273 @@
+{
+  "name": "Keyword Glow",
+  "version": 4,
+  "shaderType": "spatial",
+  "nextNodeId": 30,
+  "properties": [],
+  "nodes": [
+    {
+      "id": 0,
+      "type": "master",
+      "stage": "fragment",
+      "x": 620,
+      "y": 140,
+      "params": {}
+    },
+    {
+      "id": 100,
+      "type": "vertex_master",
+      "stage": "vertex",
+      "x": 620,
+      "y": 140,
+      "params": {}
+    },
+    {
+      "id": 101,
+      "type": "light_master",
+      "stage": "light",
+      "x": 1000,
+      "y": 150,
+      "params": {}
+    },
+    {
+      "id": 1,
+      "type": "const_vec3",
+      "stage": "fragment",
+      "x": 40,
+      "y": 60,
+      "params": {
+        "x": 0.04,
+        "y": 0.16,
+        "z": 0.19
+      }
+    },
+    {
+      "id": 2,
+      "type": "const_vec3",
+      "stage": "fragment",
+      "x": 40,
+      "y": 300,
+      "params": {
+        "x": 2.4,
+        "y": 0.85,
+        "z": 0.28
+      }
+    },
+    {
+      "id": 3,
+      "type": "keyword_bool",
+      "stage": "fragment",
+      "x": 40,
+      "y": 180,
+      "params": {
+        "keyword": "GLOW"
+      }
+    },
+    {
+      "id": 4,
+      "type": "keyword_bool",
+      "stage": "fragment",
+      "x": 40,
+      "y": 420,
+      "params": {
+        "keyword": "PULSE"
+      }
+    },
+    {
+      "id": 5,
+      "type": "time",
+      "stage": "fragment",
+      "x": 40,
+      "y": 520,
+      "params": {}
+    },
+    {
+      "id": 6,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 40,
+      "y": 600,
+      "params": {
+        "value": 3.0
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 180,
+      "y": 540,
+      "params": {}
+    },
+    {
+      "id": 8,
+      "type": "sin",
+      "stage": "fragment",
+      "x": 300,
+      "y": 540,
+      "params": {}
+    },
+    {
+      "id": 9,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 300,
+      "y": 620,
+      "params": {
+        "value": 0.5
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 420,
+      "y": 560,
+      "params": {}
+    },
+    {
+      "id": 11,
+      "type": "add",
+      "stage": "fragment",
+      "x": 520,
+      "y": 580,
+      "params": {}
+    },
+    {
+      "id": 12,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 520,
+      "y": 680,
+      "params": {
+        "value": 1.0
+      }
+    },
+    {
+      "id": 13,
+      "type": "lerp",
+      "stage": "fragment",
+      "x": 640,
+      "y": 560,
+      "params": {}
+    },
+    {
+      "id": 14,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 300,
+      "y": 300,
+      "params": {}
+    },
+    {
+      "id": 15,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 760,
+      "y": 360,
+      "params": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    },
+    {
+      "from": 5,
+      "fromPort": 0,
+      "to": 7,
+      "toPort": 0
+    },
+    {
+      "from": 6,
+      "fromPort": 0,
+      "to": 7,
+      "toPort": 1
+    },
+    {
+      "from": 7,
+      "fromPort": 0,
+      "to": 8,
+      "toPort": 0
+    },
+    {
+      "from": 8,
+      "fromPort": 0,
+      "to": 10,
+      "toPort": 0
+    },
+    {
+      "from": 9,
+      "fromPort": 0,
+      "to": 10,
+      "toPort": 1
+    },
+    {
+      "from": 10,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 0
+    },
+    {
+      "from": 9,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 1
+    },
+    {
+      "from": 12,
+      "fromPort": 0,
+      "to": 13,
+      "toPort": 0
+    },
+    {
+      "from": 11,
+      "fromPort": 0,
+      "to": 13,
+      "toPort": 1
+    },
+    {
+      "from": 4,
+      "fromPort": 0,
+      "to": 13,
+      "toPort": 2
+    },
+    {
+      "from": 2,
+      "fromPort": 0,
+      "to": 14,
+      "toPort": 0
+    },
+    {
+      "from": 3,
+      "fromPort": 0,
+      "to": 14,
+      "toPort": 1
+    },
+    {
+      "from": 14,
+      "fromPort": 0,
+      "to": 15,
+      "toPort": 0
+    },
+    {
+      "from": 13,
+      "fromPort": 0,
+      "to": 15,
+      "toPort": 1
+    },
+    {
+      "from": 15,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 5
+    }
+  ],
+  "keywords": [
+    "GLOW",
+    "PULSE"
+  ]
+}

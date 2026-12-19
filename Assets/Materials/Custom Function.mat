@@ -1,0 +1,35 @@
+{
+  "name": "Custom Function",
+  "shader": "e6a1b2c3d4e5f60718293a4b5c6d7e14",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.8,
+    0.8,
+    0.8,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.25,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "emissiveMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Copper",
+  "shader": "Standard",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.95,
+    0.53,
+    0.36,
+    1
+  ],
+  "metallic": 1,
+  "smoothness": 0.74,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "emissiveMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

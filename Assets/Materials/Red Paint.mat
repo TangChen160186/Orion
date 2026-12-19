@@ -1,0 +1,34 @@
+{
+  "name": "Red Paint",
+  "shader": "Standard",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.74,
+    0.1,
+    0.08,
+    1
+  ],
+  "metallic": 0.37768242,
+  "smoothness": 0.47854078,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

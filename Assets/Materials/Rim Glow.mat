@@ -1,0 +1,37 @@
+{
+  "name": "Rim Glow",
+  "shader": "e8dab194ff764f1885808cde161af107",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.8,
+    0.8,
+    0.8,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.5,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false,
+  "graphTextures": {
+    "_MainTex": "30f65f5768a342eaaba216d2149be70e"
+  }
+}

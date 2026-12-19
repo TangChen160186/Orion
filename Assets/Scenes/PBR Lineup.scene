@@ -1,0 +1,568 @@
+{
+  "name": "PbrLineup",
+  "version": 1,
+  "lighting": {
+    "environment": "d3a1b2c3d4e5f60718293a4b5c6d7e01",
+    "environmentIntensity": 0.9,
+    "environmentRotation": 15,
+    "heightFogDensity": 0,
+    "heightFogBaseHeight": 0,
+    "heightFogFalloff": 0.45,
+    "tonemap": 1,
+    "taa": true,
+    "autoExposure": false,
+    "ssr": true,
+    "ssrIntensity": 1,
+    "ssrMaxDistance": 12,
+    "lutGuid": "e5f4a5b6c7d8e9f0a1b2c3d4e5f60711",
+    "postGraphGuid": "",
+    "skyGraphGuid": "",
+    "view": {
+      "target": [
+        0,
+        0.86,
+        0.45
+      ],
+      "yaw": 0,
+      "pitch": 6.4,
+      "dist": 5.7
+    },
+    "lutIntensity": 0.35
+  },
+  "roots": [
+    {
+      "name": "Gloss Floor",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        26,
+        1,
+        26
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "d37fff1614024d5b932eb6ab23793f80",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "e7a1b2c3d4e5f60718293a4b5c6d7e01",
+          "castShadows": false,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "DamagedHelmet",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        -1.85,
+        0.775,
+        0.35
+      ],
+      "rotation": [
+        0,
+        0.2079117,
+        0,
+        0.9781476
+      ],
+      "scale": [
+        0.77415293,
+        0.77415293,
+        0.77415293
+      ],
+      "components": [
+        {
+          "type": "SkinnedMeshRenderer",
+          "modelGuid": "c1fbfe22edea406e961aa66dfedb0542",
+          "materialGuids": [],
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "enabled": true
+        }
+      ],
+      "children": [
+        {
+          "name": "Skeleton",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [],
+          "children": [
+            {
+              "name": "node_damagedHelmet_-6514",
+              "active": true,
+              "tag": "Untagged",
+              "layer": 0,
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0.7071068,
+                0,
+                0,
+                0.7071068
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "components": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BoomBox",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0.1,
+        0.525,
+        0.55
+      ],
+      "rotation": [
+        0,
+        -0.19080901,
+        0,
+        0.9816272
+      ],
+      "scale": [
+        53.72696,
+        53.72696,
+        53.72696
+      ],
+      "components": [
+        {
+          "type": "SkinnedMeshRenderer",
+          "modelGuid": "69404f8661e84acca99e5ada3bc12d12",
+          "materialGuids": [],
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "enabled": true
+        }
+      ],
+      "children": [
+        {
+          "name": "Skeleton",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [],
+          "children": [
+            {
+              "name": "BoomBox",
+              "active": true,
+              "tag": "Untagged",
+              "layer": 0,
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "components": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WaterBottle",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        1.9,
+        0.75,
+        0.25
+      ],
+      "rotation": [
+        0,
+        0.13917312,
+        0,
+        0.9902681
+      ],
+      "scale": [
+        5.759469,
+        5.759469,
+        5.759469
+      ],
+      "components": [
+        {
+          "type": "SkinnedMeshRenderer",
+          "modelGuid": "a016756045674be6a5a1120afeae13db",
+          "materialGuids": [],
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "enabled": true
+        }
+      ],
+      "children": [
+        {
+          "name": "Skeleton",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [],
+          "children": [
+            {
+              "name": "WaterBottle",
+              "active": true,
+              "tag": "Untagged",
+              "layer": 0,
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "components": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Key Light",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.3711676,
+        0.29472458,
+        -0.125513,
+        0.871561
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 0,
+          "color": [
+            1,
+            0.95,
+            0.88,
+            1
+          ],
+          "intensity": 2.05,
+          "range": 12,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": true,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 0.95,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Rim Light",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.017169775,
+        0.9818044,
+        -0.109153405,
+        -0.15443733
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 0,
+          "color": [
+            0.45,
+            0.65,
+            1,
+            1
+          ],
+          "intensity": 0.85,
+          "range": 12,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": false,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 0.95,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Cool Fill",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        2.8,
+        1.9,
+        -1.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 1,
+          "color": [
+            0.4,
+            0.6,
+            1,
+            1
+          ],
+          "intensity": 6,
+          "range": 9,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": false,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 1,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Warm Accent",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        -2.8,
+        1.6,
+        1.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 1,
+          "color": [
+            1,
+            0.62,
+            0.34,
+            1
+          ],
+          "intensity": 6,
+          "range": 8,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": false,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 1,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Render Camera",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        1.5,
+        -5.2
+      ],
+      "rotation": [
+        0.05636689,
+        0,
+        0,
+        0.99841017
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Camera",
+          "fov": 37,
+          "near": 0.1,
+          "far": 80,
+          "bg": [
+            0.105882354,
+            0.14117648,
+            0.1882353,
+            1
+          ],
+          "clearSkybox": true,
+          "exposure": 1,
+          "depth": 0,
+          "ortho": false,
+          "orthoSize": 5,
+          "enabled": true
+        }
+      ],
+      "children": []
+    }
+  ]
+}

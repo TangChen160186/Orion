@@ -1,0 +1,33 @@
+{
+  "name": "Matte Blue",
+  "shader": "Standard",
+  "albedoColor": [
+    0.1,
+    0.27,
+    0.62,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.22,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

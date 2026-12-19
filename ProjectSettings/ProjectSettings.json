@@ -1,0 +1,24 @@
+{
+  "projectName": "Orion Sample Project",
+  "companyName": "DefaultCompany",
+  "defaultScene": "Assets/Scenes/SampleScene.scene",
+  "rendering": {
+    "shadows": true,
+    "shadowResolution": 2048,
+    "ssao": true,
+    "bloom": true
+  },
+  "tags": [
+    "Untagged",
+    "Respawn",
+    "Finish",
+    "EditorOnly"
+  ],
+  "layers": [
+    "Default",
+    "TransparentFX",
+    "Ignore Raycast",
+    "Environment",
+    "UI"
+  ]
+}

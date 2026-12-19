@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Orion.Core\Orion.Core.csproj" />
+    <ProjectReference Include="..\Orion.Assets\Orion.Assets.csproj" />
+    <ProjectReference Include="..\Orion.Physics\Orion.Physics.csproj" />
+    <ProjectReference Include="..\Orion.Animation\Orion.Animation.csproj" />
+    <ProjectReference Include="..\Orion.Rendering\Orion.Rendering.csproj" />
+    <ProjectReference Include="..\Orion.UI\Orion.UI.csproj" />
+  </ItemGroup>
+</Project>

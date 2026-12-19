@@ -1,0 +1,109 @@
+{
+  "name": "RobotLocomotion",
+  "defaultState": "Locomotion",
+  "parameters": [
+    {
+      "name": "Speed",
+      "type": "float",
+      "default": 0
+    },
+    {
+      "name": "Jump",
+      "type": "trigger",
+      "default": 0
+    },
+    {
+      "name": "Punch",
+      "type": "trigger",
+      "default": 0
+    }
+  ],
+  "states": [
+    {
+      "name": "Locomotion",
+      "motion": {
+        "type": "blend1d",
+        "parameter": "Speed",
+        "clips": [
+          {
+            "clipGuid": "dae1d1751f168bf2e82e9a0009655284"
+          },
+          {
+            "clipGuid": "78a703e27baa800c248d15091d73f37c",
+            "threshold": 1
+          },
+          {
+            "clipGuid": "f811e66f939328944330e667cffe9ee0",
+            "threshold": 2
+          }
+        ]
+      },
+      "speed": 1,
+      "loop": true,
+      "x": 39,
+      "y": 106
+    },
+    {
+      "name": "Jump",
+      "motion": {
+        "type": "clip",
+        "clipGuid": "12dbd81cb0f093f2f8576505ff51d3cf"
+      },
+      "speed": 1,
+      "loop": false,
+      "x": 223,
+      "y": 49
+    },
+    {
+      "name": "Punch",
+      "motion": {
+        "type": "clip",
+        "clipGuid": "2e00bb1541c336fbc4c1237af8a32824"
+      },
+      "speed": 1,
+      "loop": false,
+      "x": 246,
+      "y": 163
+    }
+  ],
+  "transitions": [
+    {
+      "from": "*",
+      "to": "Jump",
+      "duration": 0.1,
+      "conditions": [
+        {
+          "param": "Jump",
+          "mode": "if",
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "from": "Locomotion",
+      "to": "Punch",
+      "duration": 0.1,
+      "conditions": [
+        {
+          "param": "Punch",
+          "mode": "if",
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "from": "Jump",
+      "to": "Locomotion",
+      "duration": 0.15,
+      "hasExitTime": true,
+      "exitTime": 0.9
+    },
+    {
+      "from": "Punch",
+      "to": "Locomotion",
+      "duration": 0.15,
+      "hasExitTime": true,
+      "exitTime": 0.95
+    }
+  ]
+}

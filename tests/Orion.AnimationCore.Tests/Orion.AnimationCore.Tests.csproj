@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Orion.AnimationCore.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Orion.AnimationCore\Orion.AnimationCore.csproj" />
+    <ProjectReference Include="..\..\src\Orion.Animation\Orion.Animation.csproj" />
+    <ProjectReference Include="..\..\src\Orion.Physics\Orion.Physics.csproj" />
+  </ItemGroup>
+</Project>

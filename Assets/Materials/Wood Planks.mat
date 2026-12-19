@@ -1,0 +1,33 @@
+{
+  "name": "Wood Planks",
+  "shader": "Standard",
+  "albedoColor": [
+    0.8,
+    0.8,
+    0.8,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.38,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    2,
+    2
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "8987a655e3634c76b7a8fdcdefdd8728",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

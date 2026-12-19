@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Orion.Core\Orion.Core.csproj" />
+    <ProjectReference Include="..\Orion.Assets\Orion.Assets.csproj" />
+    <PackageReference Include="BepuPhysics" Version="2.4.0" />
+  </ItemGroup>
+</Project>

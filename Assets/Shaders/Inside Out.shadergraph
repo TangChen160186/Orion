@@ -1,0 +1,74 @@
+{
+  "name": "Inside Out",
+  "version": 3,
+  "shaderType": "spatial",
+  "nextNodeId": 20,
+  "renderModes": [
+    "cull_front",
+    "unshaded"
+  ],
+  "properties": [
+    {
+      "name": "_BaseColor",
+      "display": "Base Color",
+      "type": "Color",
+      "float": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "color": [
+        0.62,
+        0.22,
+        0.82,
+        1.0
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "type": "master",
+      "stage": "fragment",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 100,
+      "type": "vertex_master",
+      "stage": "vertex",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 101,
+      "type": "light_master",
+      "stage": "light",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 1,
+      "type": "property",
+      "stage": "fragment",
+      "x": 40,
+      "y": 60,
+      "params": {
+        "prop": "_BaseColor"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    }
+  ]
+}

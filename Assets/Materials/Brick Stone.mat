@@ -1,0 +1,33 @@
+{
+  "name": "Brick Stone",
+  "shader": "Standard",
+  "albedoColor": [
+    0.8,
+    0.8,
+    0.8,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.18,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    2,
+    2
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "87f4eb6796e041eb8e2da7a2aace3e9e",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

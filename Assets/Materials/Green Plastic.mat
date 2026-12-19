@@ -1,0 +1,54 @@
+{
+  "name": "Green Plastic",
+  "shader": "e8dab194ff764f1885808cde161af107",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.13,
+    0.6,
+    0.33,
+    1
+  ],
+  "metallic": 0,
+  "smoothness": 0.8,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false,
+  "graphProps": {
+    "_PulseSpeed": [
+      1.1698505,
+      0,
+      0,
+      0
+    ],
+    "_RimPower": [
+      3.5191681,
+      0,
+      0,
+      0
+    ],
+    "_Metallic": [
+      0.24474037,
+      0,
+      0,
+      0
+    ]
+  }
+}

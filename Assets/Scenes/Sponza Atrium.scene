@@ -1,0 +1,357 @@
+{
+  "name": "SponzaAtrium",
+  "version": 1,
+  "lighting": {
+    "environment": "d3a1b2c3d4e5f60718293a4b5c6d7e01",
+    "environmentIntensity": 0.86,
+    "environmentRotation": 30,
+    "heightFogDensity": 0.03,
+    "heightFogBaseHeight": 0,
+    "heightFogFalloff": 0.35,
+    "tonemap": 1,
+    "taa": true,
+    "autoExposure": false,
+    "ssr": true,
+    "ssrIntensity": 0.75,
+    "ssrMaxDistance": 14,
+    "lutGuid": "",
+    "postGraphGuid": "e6a1b2c3d4e5f60718293a4b5c6d7e11",
+    "skyGraphGuid": "",
+    "view": {
+      "target": [
+        0.5,
+        2.1,
+        0
+      ],
+      "yaw": 90,
+      "pitch": 4.5,
+      "dist": 9
+    },
+    "lutIntensity": 1
+  },
+  "roots": [
+    {
+      "name": "Sponza",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "SkinnedMeshRenderer",
+          "modelGuid": "e76e925f47284d2e86d63e891632ae6e",
+          "materialGuids": [],
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "enabled": true
+        }
+      ],
+      "children": [
+        {
+          "name": "Skeleton",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [],
+          "children": [
+            {
+              "name": "Node0",
+              "active": true,
+              "tag": "Untagged",
+              "layer": 0,
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                0.008,
+                0.008,
+                0.008
+              ],
+              "components": [],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sunbeam Key",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.41653213,
+        0.23837872,
+        -0.11414828,
+        0.86985445
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 0,
+          "color": [
+            1,
+            0.86,
+            0.68,
+            1
+          ],
+          "intensity": 3.6,
+          "range": 12,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": true,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 0.95,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Cool Sky Fill",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.04422068,
+        0.9531939,
+        -0.17249611,
+        -0.24435844
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 0,
+          "color": [
+            0.5,
+            0.62,
+            0.9,
+            1
+          ],
+          "intensity": 0.42,
+          "range": 12,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": false,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 0.95,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Atrium Lantern",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        4.4,
+        -1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Light",
+          "lightType": 1,
+          "color": [
+            1,
+            0.68,
+            0.4,
+            1
+          ],
+          "intensity": 30,
+          "range": 19,
+          "spotAngle": 45,
+          "innerSpotAngle": 22,
+          "castShadows": true,
+          "shadowBias": 0.0015,
+          "shadowNormalBias": 0.6,
+          "shadowStrength": 1,
+          "shadowNear": 0.2,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Dust Motes",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        2.4,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "ParticleSystem",
+          "textureGuid": "",
+          "maxParticles": 56,
+          "duration": 7,
+          "emissionRate": 8,
+          "lifetime": 6,
+          "speed": 0.28,
+          "spread": 0.9,
+          "startSize": 0.035,
+          "endSize": 0.018,
+          "gravity": [
+            0,
+            0.02,
+            0
+          ],
+          "startColor": [
+            1,
+            0.86,
+            0.62,
+            0.32
+          ],
+          "endColor": [
+            1,
+            0.72,
+            0.45,
+            0
+          ],
+          "additive": true,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Render Camera",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        -9.6,
+        1.68,
+        -0.35
+      ],
+      "rotation": [
+        -0.013590444,
+        0.69280404,
+        0.013061151,
+        0.7208795
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Camera",
+          "fov": 62,
+          "near": 0.1,
+          "far": 80,
+          "bg": [
+            0.105882354,
+            0.14117648,
+            0.1882353,
+            1
+          ],
+          "clearSkybox": true,
+          "exposure": 1,
+          "depth": 0,
+          "ortho": false,
+          "orthoSize": 5,
+          "enabled": true
+        }
+      ],
+      "children": []
+    }
+  ]
+}

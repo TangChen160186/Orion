@@ -1,0 +1,3334 @@
+{
+  "name": "SampleScene",
+  "version": 1,
+  "roots": [
+    {
+      "name": "Environment",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [],
+      "children": [
+        {
+          "name": "Ground",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0,
+            2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            34,
+            1,
+            34
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "d37fff1614024d5b932eb6ab23793f80",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "a2fb523c7f3f496d8dde996b20c50676",
+              "castShadows": false,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "BoxCollider",
+              "center": [
+                0,
+                -0.5,
+                0
+              ],
+              "size": [
+                1,
+                1,
+                1
+              ],
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Back Wall",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            2.6,
+            7.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            26,
+            5.2,
+            0.5
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "06dce7ffad8c466183e5928b6c4c8385",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Left Ledge",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            -7.6,
+            0.35,
+            1.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            2.2,
+            0.7,
+            12
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "8c3596ece22c47c086948ab0b2c61a45",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Step Cube",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            6.9,
+            0.25,
+            0.6
+          ],
+          "rotation": [
+            0,
+            0.104528464,
+            0,
+            0.9945219
+          ],
+          "scale": [
+            1.8,
+            0.5,
+            1.8
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "ef1116d7ac4445bc98b3b749bf79be34",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Crate",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            7,
+            0.95,
+            0.4
+          ],
+          "rotation": [
+            0,
+            -0.15643448,
+            0,
+            0.98768836
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "ef1116d7ac4445bc98b3b749bf79be34",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Pillar Left",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            -9.378551,
+            2.2,
+            -1.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.9,
+            4.4,
+            0.9
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "1664279db27845f285c08567e04049d9",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "06dce7ffad8c466183e5928b6c4c8385",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Pillar Right",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            8.4,
+            2.2,
+            -1.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.9,
+            4.4,
+            0.9
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "1664279db27845f285c08567e04049d9",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "06dce7ffad8c466183e5928b6c4c8385",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Material Showcase",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0.09662557,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [],
+      "children": [
+        {
+          "name": "Ball Red Paint",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            -4.8,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "95f17d4306954a00b2c0f58e60012556",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Ball Gold",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            -3.2000003,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "145b3e3f9db943a49f09cc5128ac2df2",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Ball Chrome",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            -1.6000001,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "caed2005b98643378cfa02dca07e6351",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Ball Copper",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "69f9e4f4f462427e9ba926130bd31979",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Ball Matte Blue",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            1.5999999,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "864c0084c6e443f9ba40c383afb3590c",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Ball Green Plastic",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            3.1999996,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "4e71c4f1bd4847608a8e990e2c38d7d6",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Ball Checkered",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            4.8,
+            0.55,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "components": [
+            {
+              "type": "MeshFilter",
+              "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+              "enabled": true
+            },
+            {
+              "type": "MeshRenderer",
+              "materialGuid": "9051f73f84ac452785ed6996f79dd63a",
+              "castShadows": true,
+              "receiveShadows": true,
+              "tint": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "static": false,
+              "enabled": true
+            },
+            {
+              "type": "SphereCollider",
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "radius": 0.5,
+              "isTrigger": false
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Hero Torus",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        2.3435874,
+        1.8
+      ],
+      "rotation": [
+        0.103911996,
+        0.7383053,
+        -0.1169361,
+        0.65607435
+      ],
+      "scale": [
+        2.3,
+        2.3,
+        2.3
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "3b6fe9a992a04e81b4e9510a292523aa",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "69f9e4f4f462427e9ba926130bd31979",
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        },
+        {
+          "type": "Animator",
+          "controllerGuid": "",
+          "clipGuid": "5f516b9fd62b41cb9b3b35a3a1069dd8",
+          "speed": 0.8,
+          "loop": true,
+          "playOnAwake": true,
+          "applyRootMotion": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Hover Cube",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        -3.1,
+        0.75,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0.2079117,
+        0,
+        0.9781476
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "145b3e3f9db943a49f09cc5128ac2df2",
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        },
+        {
+          "type": "Animator",
+          "controllerGuid": "",
+          "clipGuid": "a77bf59c0a9b40bdbad1ce81c7016fcb",
+          "speed": 1,
+          "loop": true,
+          "playOnAwake": true,
+          "applyRootMotion": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Glass Sphere",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        3.2,
+        0.62,
+        0.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "1ad6424010b3419e8af475469d81f3cb",
+          "castShadows": false,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        },
+        {
+          "type": "SphereCollider",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.5,
+          "isTrigger": false
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Amber Lamp",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        -5.6,
+        0.28,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "dfe2280aa4c348ae8bc2703fb2ecb5c6",
+          "castShadows": false,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Cyan Lamp",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        5.6,
+        0.28,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "dfe2280aa4c348ae8bc2703fb2ecb5c6",
+          "castShadows": false,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Physics Crate",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        -1.6,
+        4.6,
+        -2.4
+      ],
+      "rotation": [
+        0.14023955,
+        0.1627765,
+        0.04549858,
+        0.9755853
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "f6fe0ae62a8749feb3584872b2aa0c1d",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "95f17d4306954a00b2c0f58e60012556",
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        },
+        {
+          "type": "BoxCollider",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false
+        },
+        {
+          "type": "Rigidbody",
+          "mass": 2,
+          "drag": 0,
+          "angularDrag": 0.05,
+          "useGravity": true,
+          "isKinematic": false,
+          "freezeRotation": false,
+          "freezePosition": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Physics Ball",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        1.2,
+        5.8,
+        -2.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "MeshFilter",
+          "meshGuid": "eb8772ddc31c469f84128ad8c0dca36e",
+          "enabled": true
+        },
+        {
+          "type": "MeshRenderer",
+          "materialGuid": "4e71c4f1bd4847608a8e990e2c38d7d6",
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "static": false,
+          "enabled": true
+        },
+        {
+          "type": "SphereCollider",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.5,
+          "isTrigger": false
+        },
+        {
+          "type": "Rigidbody",
+          "mass": 1.5,
+          "drag": 0,
+          "angularDrag": 0.05,
+          "useGravity": true,
+          "isKinematic": false,
+          "freezeRotation": false,
+          "freezePosition": false,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Lighting",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [],
+      "children": [
+        {
+          "name": "Sun",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            7,
+            -4
+          ],
+          "rotation": [
+            0.37559485,
+            -0.25372553,
+            0.107700095,
+            0.8848461
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "type": "Light",
+              "lightType": 0,
+              "color": [
+                1,
+                0.94,
+                0.84,
+                1
+              ],
+              "intensity": 3.6,
+              "range": 12,
+              "spotAngle": 45,
+              "innerSpotAngle": 22,
+              "castShadows": true,
+              "shadowBias": 0.0015,
+              "shadowNormalBias": 0.6,
+              "shadowStrength": 0.92,
+              "shadowNear": 0.2,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Cool Rim Light",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            6,
+            6
+          ],
+          "rotation": [
+            0.06668271,
+            0.9327081,
+            -0.26744974,
+            0.23255026
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "type": "Light",
+              "lightType": 0,
+              "color": [
+                0.45,
+                0.62,
+                1,
+                1
+              ],
+              "intensity": 0.55,
+              "range": 12,
+              "spotAngle": 45,
+              "innerSpotAngle": 22,
+              "castShadows": false,
+              "shadowBias": 0.0015,
+              "shadowNormalBias": 0.6,
+              "shadowStrength": 1,
+              "shadowNear": 0.2,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Amber Point Light",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            -5.4,
+            1.3,
+            -2.8
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "type": "Light",
+              "lightType": 1,
+              "color": [
+                1,
+                0.52,
+                0.2,
+                1
+              ],
+              "intensity": 11,
+              "range": 8.5,
+              "spotAngle": 45,
+              "innerSpotAngle": 22,
+              "castShadows": false,
+              "shadowBias": 0.0015,
+              "shadowNormalBias": 0.6,
+              "shadowStrength": 1,
+              "shadowNear": 0.2,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Cyan Point Light",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            5.4,
+            1.3,
+            -2.8
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "type": "Light",
+              "lightType": 1,
+              "color": [
+                0.22,
+                0.55,
+                1,
+                1
+              ],
+              "intensity": 11,
+              "range": 8.5,
+              "spotAngle": 45,
+              "innerSpotAngle": 22,
+              "castShadows": false,
+              "shadowBias": 0.0015,
+              "shadowNormalBias": 0.6,
+              "shadowStrength": 1,
+              "shadowNear": 0.2,
+              "enabled": true
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "Hero Spot",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0.6,
+            6.6,
+            -3
+          ],
+          "rotation": [
+            0.4688282,
+            -0.046209913,
+            0.024570247,
+            0.88173753
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "type": "Light",
+              "lightType": 2,
+              "color": [
+                1,
+                0.95,
+                0.88,
+                1
+              ],
+              "intensity": 90,
+              "range": 18,
+              "spotAngle": 54,
+              "innerSpotAngle": 26,
+              "castShadows": true,
+              "shadowBias": 0.0015,
+              "shadowNormalBias": 0.6,
+              "shadowStrength": 1,
+              "shadowNear": 0.2,
+              "enabled": true
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Main Camera",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        0,
+        2.55,
+        -9.4
+      ],
+      "rotation": [
+        0.047013287,
+        0,
+        0,
+        0.9988943
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Camera",
+          "fov": 46,
+          "near": 0.1,
+          "far": 300,
+          "bg": [
+            0.105882354,
+            0.14117648,
+            0.1882353,
+            1
+          ],
+          "clearSkybox": true,
+          "exposure": 1,
+          "depth": 0,
+          "ortho": false,
+          "orthoSize": 5,
+          "enabled": true
+        }
+      ],
+      "children": []
+    },
+    {
+      "name": "Robot",
+      "active": true,
+      "tag": "Untagged",
+      "layer": 0,
+      "position": [
+        4.3,
+        0.02,
+        2.4
+      ],
+      "rotation": [
+        0,
+        1,
+        -0,
+        -4.371139E-08
+      ],
+      "scale": [
+        0.41468462,
+        0.41468462,
+        0.41468462
+      ],
+      "components": [
+        {
+          "type": "SkinnedMeshRenderer",
+          "modelGuid": "0b852bd111394e85af0e57bb1a54ec53",
+          "materialGuids": [],
+          "castShadows": true,
+          "receiveShadows": true,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "morphWeights": [
+            0,
+            0,
+            0
+          ],
+          "enabled": true
+        },
+        {
+          "type": "Animator",
+          "controllerGuid": "",
+          "clipGuid": "2e00bb1541c336fbc4c1237af8a32824",
+          "speed": 1,
+          "loop": true,
+          "playOnAwake": true,
+          "applyRootMotion": false,
+          "enabled": true
+        }
+      ],
+      "children": [
+        {
+          "name": "Skeleton",
+          "active": true,
+          "tag": "Untagged",
+          "layer": 0,
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "components": [],
+          "children": [
+            {
+              "name": "RootNode",
+              "active": true,
+              "tag": "Untagged",
+              "layer": 0,
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "components": [],
+              "children": [
+                {
+                  "name": "RobotArmature",
+                  "active": true,
+                  "tag": "Untagged",
+                  "layer": 0,
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    -0.7071068,
+                    0,
+                    0,
+                    0.7071067
+                  ],
+                  "scale": [
+                    100,
+                    100,
+                    100
+                  ],
+                  "components": [],
+                  "children": [
+                    {
+                      "name": "Bone",
+                      "active": true,
+                      "tag": "Untagged",
+                      "layer": 0,
+                      "position": [
+                        -3.195463E-05,
+                        0.0019504809,
+                        -5.885174E-05
+                      ],
+                      "rotation": [
+                        0.7071068,
+                        1.6858743E-07,
+                        1.685874E-07,
+                        0.7071067
+                      ],
+                      "scale": [
+                        1,
+                        1,
+                        1
+                      ],
+                      "components": [],
+                      "children": [
+                        {
+                          "name": "Foot.L",
+                          "active": true,
+                          "tag": "Untagged",
+                          "layer": 0,
+                          "position": [
+                            0.00636722,
+                            0.00030579208,
+                            0.0005701468
+                          ],
+                          "rotation": [
+                            -1.0893066E-08,
+                            0.6955496,
+                            0.7184781,
+                            1.1562575E-07
+                          ],
+                          "scale": [
+                            1,
+                            1,
+                            1
+                          ],
+                          "components": [],
+                          "children": [
+                            {
+                              "name": "Foot.L",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                9.468794E-05,
+                                0.0031688297,
+                                0.0038344509
+                              ],
+                              "rotation": [
+                                1.0470357E-07,
+                                -0.016212977,
+                                0.9998686,
+                                1.9643056E-07
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            },
+                            {
+                              "name": "Foot.L_end",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                1.110223E-18,
+                                0.0032554893,
+                                -3.469447E-20
+                              ],
+                              "rotation": [
+                                -3.469447E-18,
+                                -1.2407709E-23,
+                                -4.3048E-41,
+                                1
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Body",
+                          "active": true,
+                          "tag": "Untagged",
+                          "layer": 0,
+                          "position": [
+                            5.2458956E-05,
+                            0.014139696,
+                            0.0030772276
+                          ],
+                          "rotation": [
+                            -0.00069117546,
+                            0.00069123507,
+                            -0.00069117546,
+                            0.9999993
+                          ],
+                          "scale": [
+                            1,
+                            1,
+                            1
+                          ],
+                          "components": [],
+                          "children": [
+                            {
+                              "name": "Torso",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                -4.7661215E-05,
+                                0.008012581,
+                                -0.0013225288
+                              ],
+                              "rotation": [
+                                -0.7071068,
+                                -2.528811E-07,
+                                -2.5288116E-07,
+                                0.7071067
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            },
+                            {
+                              "name": "Hips",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                -2.0504984E-05,
+                                -0.0009657454,
+                                -0.0011267167
+                              ],
+                              "rotation": [
+                                -0.11895506,
+                                -2.6579036E-07,
+                                -5.3384667E-08,
+                                0.99289966
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": [
+                                {
+                                  "name": "Abdomen",
+                                  "active": true,
+                                  "tag": "Untagged",
+                                  "layer": 0,
+                                  "position": [
+                                    -2.1649348E-17,
+                                    0.0032879189,
+                                    -7.4505804E-11
+                                  ],
+                                  "rotation": [
+                                    0.11516517,
+                                    4.351357E-07,
+                                    7.130795E-08,
+                                    0.9933464
+                                  ],
+                                  "scale": [
+                                    1,
+                                    1,
+                                    1
+                                  ],
+                                  "components": [],
+                                  "children": [
+                                    {
+                                      "name": "Torso",
+                                      "active": true,
+                                      "tag": "Untagged",
+                                      "layer": 0,
+                                      "position": [
+                                        -5.0515146E-17,
+                                        0.0048458437,
+                                        -3.72529E-11
+                                      ],
+                                      "rotation": [
+                                        0.05827488,
+                                        -8.3091805E-07,
+                                        1.3032785E-08,
+                                        0.9983006
+                                      ],
+                                      "scale": [
+                                        1,
+                                        1,
+                                        1
+                                      ],
+                                      "components": [],
+                                      "children": [
+                                        {
+                                          "name": "Neck",
+                                          "active": true,
+                                          "tag": "Untagged",
+                                          "layer": 0,
+                                          "position": [
+                                            2.8393953E-16,
+                                            0.0058408836,
+                                            2.7939676E-10
+                                          ],
+                                          "rotation": [
+                                            -0.043380924,
+                                            -0.014181295,
+                                            0.028290274,
+                                            0.99855727
+                                          ],
+                                          "scale": [
+                                            1,
+                                            1,
+                                            1
+                                          ],
+                                          "components": [],
+                                          "children": [
+                                            {
+                                              "name": "Head",
+                                              "active": true,
+                                              "tag": "Untagged",
+                                              "layer": 0,
+                                              "position": [
+                                                1.2252713E-10,
+                                                0.0030986592,
+                                                5.0058586E-11
+                                              ],
+                                              "rotation": [
+                                                -0.031104386,
+                                                -0.0034559965,
+                                                -0.00069117546,
+                                                0.99950993
+                                              ],
+                                              "scale": [
+                                                1,
+                                                1,
+                                                1
+                                              ],
+                                              "components": [],
+                                              "children": [
+                                                {
+                                                  "name": "Head",
+                                                  "active": true,
+                                                  "tag": "Untagged",
+                                                  "layer": 0,
+                                                  "position": [
+                                                    -8.957982E-06,
+                                                    0.0064762128,
+                                                    0.00036396846
+                                                  ],
+                                                  "rotation": [
+                                                    -0.7137092,
+                                                    0.0010214144,
+                                                    -0.00096293696,
+                                                    0.70044076
+                                                  ],
+                                                  "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                  ],
+                                                  "components": [],
+                                                  "children": []
+                                                },
+                                                {
+                                                  "name": "Head_end",
+                                                  "active": true,
+                                                  "tag": "Untagged",
+                                                  "layer": 0,
+                                                  "position": [
+                                                    2.7755575E-19,
+                                                    0.011082832,
+                                                    -2.7755575E-19
+                                                  ],
+                                                  "rotation": [
+                                                    -6.938894E-18,
+                                                    -1.3877788E-17,
+                                                    -7.806256E-18,
+                                                    1
+                                                  ],
+                                                  "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                  ],
+                                                  "components": [],
+                                                  "children": []
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "Shoulder.L",
+                                          "active": true,
+                                          "tag": "Untagged",
+                                          "layer": 0,
+                                          "position": [
+                                            0.005827377,
+                                            0.0029672026,
+                                            0.00032441298
+                                          ],
+                                          "rotation": [
+                                            0.0114497235,
+                                            0.053247083,
+                                            0.97619987,
+                                            -0.20992272
+                                          ],
+                                          "scale": [
+                                            1,
+                                            1,
+                                            1
+                                          ],
+                                          "components": [],
+                                          "children": [
+                                            {
+                                              "name": "Shoulder.L",
+                                              "active": true,
+                                              "tag": "Untagged",
+                                              "layer": 0,
+                                              "position": [
+                                                -3.8099288E-06,
+                                                -9.833649E-06,
+                                                -4.1509586E-05
+                                              ],
+                                              "rotation": [
+                                                0.49347365,
+                                                0.5064432,
+                                                -0.5064421,
+                                                -0.4934728
+                                              ],
+                                              "scale": [
+                                                1,
+                                                1,
+                                                1
+                                              ],
+                                              "components": [],
+                                              "children": []
+                                            },
+                                            {
+                                              "name": "UpperArm.L",
+                                              "active": true,
+                                              "tag": "Untagged",
+                                              "layer": 0,
+                                              "position": [
+                                                -8.405564E-10,
+                                                0.0008403582,
+                                                2.2934045E-11
+                                              ],
+                                              "rotation": [
+                                                -0.054605484,
+                                                -0.6905178,
+                                                0.06981212,
+                                                0.7178647
+                                              ],
+                                              "scale": [
+                                                1,
+                                                1,
+                                                1
+                                              ],
+                                              "components": [],
+                                              "children": [
+                                                {
+                                                  "name": "Arm.L",
+                                                  "active": true,
+                                                  "tag": "Untagged",
+                                                  "layer": 0,
+                                                  "position": [
+                                                    0.00035145492,
+                                                    -0.006678103,
+                                                    -0.00075934053
+                                                  ],
+                                                  "rotation": [
+                                                    0.0278563,
+                                                    0.020083355,
+                                                    0.72807467,
+                                                    0.6846371
+                                                  ],
+                                                  "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                  ],
+                                                  "components": [],
+                                                  "children": []
+                                                },
+                                                {
+                                                  "name": "LowerArm.L",
+                                                  "active": true,
+                                                  "tag": "Untagged",
+                                                  "layer": 0,
+                                                  "position": [
+                                                    3.7252902E-11,
+                                                    0.006572922,
+                                                    2.9196963E-09
+                                                  ],
+                                                  "rotation": [
+                                                    0.31035286,
+                                                    0.49974412,
+                                                    -0.3642671,
+                                                    0.72197396
+                                                  ],
+                                                  "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                  ],
+                                                  "components": [],
+                                                  "children": [
+                                                    {
+                                                      "name": "Palm2.L",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        2.9802322E-10,
+                                                        0.013682,
+                                                        0
+                                                      ],
+                                                      "rotation": [
+                                                        -0.003352782,
+                                                        0.0058750003,
+                                                        -0.32552558,
+                                                        0.9455091
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Middle1.L",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            -2.9802322E-10,
+                                                            0.0037119798,
+                                                            -2.2351741E-10
+                                                          ],
+                                                          "rotation": [
+                                                            -0.0044211387,
+                                                            0.023823954,
+                                                            -0.552072,
+                                                            0.8334443
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Middle2.L",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                1.4901161E-10,
+                                                                0.0018936688,
+                                                                -9.685754E-10
+                                                              ],
+                                                              "rotation": [
+                                                                -0.038110822,
+                                                                0.00093410444,
+                                                                -0.6996557,
+                                                                0.7134625
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": [
+                                                                {
+                                                                  "name": "Middle2.L_end",
+                                                                  "active": true,
+                                                                  "tag": "Untagged",
+                                                                  "layer": 0,
+                                                                  "position": [
+                                                                    0,
+                                                                    0.0013147496,
+                                                                    0
+                                                                  ],
+                                                                  "rotation": [
+                                                                    -3.1597288E-35,
+                                                                    -2.6020852E-18,
+                                                                    -1.2143064E-17,
+                                                                    1
+                                                                  ],
+                                                                  "scale": [
+                                                                    1,
+                                                                    1,
+                                                                    1
+                                                                  ],
+                                                                  "components": [],
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "Thumb.L",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        0.00084174227,
+                                                        0.0125747435,
+                                                        0.0018977815
+                                                      ],
+                                                      "rotation": [
+                                                        0.72987413,
+                                                        0.6353415,
+                                                        0.21108931,
+                                                        0.13808046
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Thumb2.L",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            -5.9604643E-10,
+                                                            0.0013667276,
+                                                            8.9406965E-10
+                                                          ],
+                                                          "rotation": [
+                                                            -0.24897371,
+                                                            0.6271844,
+                                                            0.63088644,
+                                                            -0.38292837
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Thumb2.L_end",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                1.110223E-18,
+                                                                0.0012678442,
+                                                                0
+                                                              ],
+                                                              "rotation": [
+                                                                -1.3877788E-17,
+                                                                2.7755576E-17,
+                                                                -2.7755576E-17,
+                                                                1
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": []
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "Palm1.L",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        2.9802322E-10,
+                                                        0.013682,
+                                                        0
+                                                      ],
+                                                      "rotation": [
+                                                        0.303971,
+                                                        0.27878904,
+                                                        -0.21035032,
+                                                        0.8863583
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Index.L",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            -2.9802322E-10,
+                                                            0.0042242645,
+                                                            -1.4901161E-10
+                                                          ],
+                                                          "rotation": [
+                                                            0.04673539,
+                                                            -0.39611113,
+                                                            -0.58906084,
+                                                            0.7027938
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Index2.L",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                -2.9802322E-10,
+                                                                0.001893667,
+                                                                -6.705522E-10
+                                                              ],
+                                                              "rotation": [
+                                                                -0.042587195,
+                                                                -0.018379627,
+                                                                -0.6999623,
+                                                                0.71267194
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": [
+                                                                {
+                                                                  "name": "Index2.L_end",
+                                                                  "active": true,
+                                                                  "tag": "Untagged",
+                                                                  "layer": 0,
+                                                                  "position": [
+                                                                    0,
+                                                                    0.0013147524,
+                                                                    0
+                                                                  ],
+                                                                  "rotation": [
+                                                                    2.4074124E-35,
+                                                                    -6.938894E-18,
+                                                                    3.469447E-18,
+                                                                    1
+                                                                  ],
+                                                                  "scale": [
+                                                                    1,
+                                                                    1,
+                                                                    1
+                                                                  ],
+                                                                  "components": [],
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "Palm3.L",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        2.9802322E-10,
+                                                        0.013682,
+                                                        0
+                                                      ],
+                                                      "rotation": [
+                                                        -0.33556616,
+                                                        -0.33644053,
+                                                        -0.18058959,
+                                                        0.8611565
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Ring1.L",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            5.9604643E-10,
+                                                            0.004262065,
+                                                            7.4505804E-11
+                                                          ],
+                                                          "rotation": [
+                                                            -0.06801667,
+                                                            0.4831853,
+                                                            -0.5840136,
+                                                            0.64871705
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Ring2.L",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                5.2154064E-10,
+                                                                0.0018936668,
+                                                                2.9802322E-10
+                                                              ],
+                                                              "rotation": [
+                                                                -0.04258728,
+                                                                -0.018379448,
+                                                                -0.6999624,
+                                                                0.7126719
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": [
+                                                                {
+                                                                  "name": "Ring2.L_end",
+                                                                  "active": true,
+                                                                  "tag": "Untagged",
+                                                                  "layer": 0,
+                                                                  "position": [
+                                                                    2.220446E-18,
+                                                                    0.0013147524,
+                                                                    -1.110223E-18
+                                                                  ],
+                                                                  "rotation": [
+                                                                    -8.326673E-17,
+                                                                    5.2041704E-18,
+                                                                    -1.0408341E-17,
+                                                                    1
+                                                                  ],
+                                                                  "scale": [
+                                                                    1,
+                                                                    1,
+                                                                    1
+                                                                  ],
+                                                                  "components": [],
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "name": "Shoulder.R",
+                                          "active": true,
+                                          "tag": "Untagged",
+                                          "layer": 0,
+                                          "position": [
+                                            -0.006368157,
+                                            0.0029674696,
+                                            0.00032439095
+                                          ],
+                                          "rotation": [
+                                            -0.012289017,
+                                            0.053060394,
+                                            0.972768,
+                                            0.22529107
+                                          ],
+                                          "scale": [
+                                            1,
+                                            1,
+                                            1
+                                          ],
+                                          "components": [],
+                                          "children": [
+                                            {
+                                              "name": "Shoulder.R",
+                                              "active": true,
+                                              "tag": "Untagged",
+                                              "layer": 0,
+                                              "position": [
+                                                3.5178662E-06,
+                                                -3.312677E-06,
+                                                -4.1509586E-05
+                                              ],
+                                              "rotation": [
+                                                0.4975289,
+                                                -0.50245833,
+                                                0.5024588,
+                                                -0.49752963
+                                              ],
+                                              "scale": [
+                                                1,
+                                                1,
+                                                1
+                                              ],
+                                              "components": [],
+                                              "children": []
+                                            },
+                                            {
+                                              "name": "UpperArm.R",
+                                              "active": true,
+                                              "tag": "Untagged",
+                                              "layer": 0,
+                                              "position": [
+                                                2.1533855E-10,
+                                                0.0010217777,
+                                                1.1848442E-11
+                                              ],
+                                              "rotation": [
+                                                0.0435462,
+                                                0.8044766,
+                                                0.057370365,
+                                                0.58960134
+                                              ],
+                                              "scale": [
+                                                1,
+                                                1,
+                                                1
+                                              ],
+                                              "components": [],
+                                              "children": [
+                                                {
+                                                  "name": "Arm.R",
+                                                  "active": true,
+                                                  "tag": "Untagged",
+                                                  "layer": 0,
+                                                  "position": [
+                                                    -7.9408885E-05,
+                                                    0.0033493924,
+                                                    -4.7258138E-05
+                                                  ],
+                                                  "rotation": [
+                                                    0.10148204,
+                                                    -0.08723049,
+                                                    -0.722726,
+                                                    0.6780556
+                                                  ],
+                                                  "scale": [
+                                                    0.22704065,
+                                                    0.22704057,
+                                                    0.22704057
+                                                  ],
+                                                  "components": [],
+                                                  "children": []
+                                                },
+                                                {
+                                                  "name": "LowerArm.R",
+                                                  "active": true,
+                                                  "tag": "Untagged",
+                                                  "layer": 0,
+                                                  "position": [
+                                                    1.862645E-10,
+                                                    0.0057523814,
+                                                    -1.0244549E-09
+                                                  ],
+                                                  "rotation": [
+                                                    -0.08916593,
+                                                    0.70478076,
+                                                    -0.2550561,
+                                                    -0.65595734
+                                                  ],
+                                                  "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                  ],
+                                                  "components": [],
+                                                  "children": [
+                                                    {
+                                                      "name": "Palm2.R",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        -5.9604643E-10,
+                                                        0.01379717,
+                                                        -8.9406965E-10
+                                                      ],
+                                                      "rotation": [
+                                                        -0.03721217,
+                                                        -0.07471847,
+                                                        0.3232538,
+                                                        0.9426237
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Middle1.R",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            5.9604643E-10,
+                                                            0.0037119794,
+                                                            -4.4703483E-10
+                                                          ],
+                                                          "rotation": [
+                                                            -0.04367835,
+                                                            -0.010327793,
+                                                            0.52508897,
+                                                            0.849863
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Middle2.R",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                -2.2351741E-10,
+                                                                0.0018936684,
+                                                                1.4901161E-10
+                                                              ],
+                                                              "rotation": [
+                                                                0.03486811,
+                                                                -0.039005514,
+                                                                0.50471896,
+                                                                0.8616969
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": [
+                                                                {
+                                                                  "name": "Middle2.R_end",
+                                                                  "active": true,
+                                                                  "tag": "Untagged",
+                                                                  "layer": 0,
+                                                                  "position": [
+                                                                    0,
+                                                                    0.0013147496,
+                                                                    0
+                                                                  ],
+                                                                  "rotation": [
+                                                                    -5.551115E-17,
+                                                                    5.551115E-17,
+                                                                    -5.551115E-17,
+                                                                    1
+                                                                  ],
+                                                                  "scale": [
+                                                                    1,
+                                                                    1,
+                                                                    1
+                                                                  ],
+                                                                  "components": [],
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "Thumb.R",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        -0.0011636423,
+                                                        0.012689992,
+                                                        0.0017193648
+                                                      ],
+                                                      "rotation": [
+                                                        0.66946477,
+                                                        -0.58701354,
+                                                        -0.27999583,
+                                                        0.3589352
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Thumb2.R",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            -5.867332E-10,
+                                                            0.0013667273,
+                                                            -1.7881393E-09
+                                                          ],
+                                                          "rotation": [
+                                                            -0.1355721,
+                                                            0.735133,
+                                                            0.5946211,
+                                                            -0.29601586
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Thumb2.R_end",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                0,
+                                                                0.0012678442,
+                                                                -2.220446E-18
+                                                              ],
+                                                              "rotation": [
+                                                                -2.2569492E-36,
+                                                                -2.6020852E-18,
+                                                                -8.6736174E-19,
+                                                                1
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": []
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "Palm1.R",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        -5.9604643E-10,
+                                                        0.01379717,
+                                                        -8.9406965E-10
+                                                      ],
+                                                      "rotation": [
+                                                        -0.15843672,
+                                                        0.7430613,
+                                                        0.33388186,
+                                                        0.5579253
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Index.R",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            0,
+                                                            0.004224268,
+                                                            1.4901161E-10
+                                                          ],
+                                                          "rotation": [
+                                                            -0.50466263,
+                                                            -0.57382095,
+                                                            0.13577414,
+                                                            0.6305637
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Index2.R",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                7.4505804E-11,
+                                                                0.0018936659,
+                                                                -2.235174E-09
+                                                              ],
+                                                              "rotation": [
+                                                                -0.041869227,
+                                                                -0.0120427115,
+                                                                0.52723795,
+                                                                0.8486001
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": [
+                                                                {
+                                                                  "name": "Index2.R_end",
+                                                                  "active": true,
+                                                                  "tag": "Untagged",
+                                                                  "layer": 0,
+                                                                  "position": [
+                                                                    1.110223E-18,
+                                                                    0.0013147524,
+                                                                    0
+                                                                  ],
+                                                                  "rotation": [
+                                                                    2.7755576E-17,
+                                                                    1.3877788E-17,
+                                                                    6.938894E-18,
+                                                                    1
+                                                                  ],
+                                                                  "scale": [
+                                                                    1,
+                                                                    1,
+                                                                    1
+                                                                  ],
+                                                                  "components": [],
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "Palm3.R",
+                                                      "active": true,
+                                                      "tag": "Untagged",
+                                                      "layer": 0,
+                                                      "position": [
+                                                        -5.9604643E-10,
+                                                        0.01379717,
+                                                        -8.9406965E-10
+                                                      ],
+                                                      "rotation": [
+                                                        -0.11510855,
+                                                        0.8580547,
+                                                        -0.36312085,
+                                                        -0.34443507
+                                                      ],
+                                                      "scale": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                      ],
+                                                      "components": [],
+                                                      "children": [
+                                                        {
+                                                          "name": "Ring1.R",
+                                                          "active": true,
+                                                          "tag": "Untagged",
+                                                          "layer": 0,
+                                                          "position": [
+                                                            -7.4505804E-11,
+                                                            0.004262064,
+                                                            8.5681673E-10
+                                                          ],
+                                                          "rotation": [
+                                                            0.57521844,
+                                                            0.5529013,
+                                                            0.11674302,
+                                                            0.59143466
+                                                          ],
+                                                          "scale": [
+                                                            1,
+                                                            1,
+                                                            1
+                                                          ],
+                                                          "components": [],
+                                                          "children": [
+                                                            {
+                                                              "name": "Ring2.R",
+                                                              "active": true,
+                                                              "tag": "Untagged",
+                                                              "layer": 0,
+                                                              "position": [
+                                                                2.2351741E-10,
+                                                                0.0018936662,
+                                                                5.9604643E-10
+                                                              ],
+                                                              "rotation": [
+                                                                0.13860282,
+                                                                0.024903016,
+                                                                0.42706296,
+                                                                0.89318883
+                                                              ],
+                                                              "scale": [
+                                                                1,
+                                                                1,
+                                                                1
+                                                              ],
+                                                              "components": [],
+                                                              "children": [
+                                                                {
+                                                                  "name": "Ring2.R_end",
+                                                                  "active": true,
+                                                                  "tag": "Untagged",
+                                                                  "layer": 0,
+                                                                  "position": [
+                                                                    0,
+                                                                    0.0013147524,
+                                                                    0
+                                                                  ],
+                                                                  "rotation": [
+                                                                    0,
+                                                                    1.3877788E-17,
+                                                                    0,
+                                                                    1
+                                                                  ],
+                                                                  "scale": [
+                                                                    1,
+                                                                    1,
+                                                                    1
+                                                                  ],
+                                                                  "components": [],
+                                                                  "children": []
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "UpperLeg.L",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                0.0062824613,
+                                0.000962255,
+                                -0.001825609
+                              ],
+                              "rotation": [
+                                0.9856143,
+                                0.01728028,
+                                -0.083636284,
+                                0.14584512
+                              ],
+                              "scale": [
+                                1,
+                                1.0000018,
+                                1.0000156
+                              ],
+                              "components": [],
+                              "children": [
+                                {
+                                  "name": "Leg.L",
+                                  "active": true,
+                                  "tag": "Untagged",
+                                  "layer": 0,
+                                  "position": [
+                                    -6.7401525E-05,
+                                    0.0033247864,
+                                    -2.8693676E-05
+                                  ],
+                                  "rotation": [
+                                    0.7775823,
+                                    -0.0016216922,
+                                    0.0025967048,
+                                    0.62877375
+                                  ],
+                                  "scale": [
+                                    1,
+                                    1,
+                                    1
+                                  ],
+                                  "components": [],
+                                  "children": []
+                                },
+                                {
+                                  "name": "LowerLeg.L",
+                                  "active": true,
+                                  "tag": "Untagged",
+                                  "layer": 0,
+                                  "position": [
+                                    6.891787E-10,
+                                    0.006110068,
+                                    -1.4901161E-10
+                                  ],
+                                  "rotation": [
+                                    0.27717483,
+                                    0.00069123507,
+                                    -0.00069117546,
+                                    0.960819
+                                  ],
+                                  "scale": [
+                                    1,
+                                    1,
+                                    1
+                                  ],
+                                  "components": [],
+                                  "children": [
+                                    {
+                                      "name": "LowerLeg.L",
+                                      "active": true,
+                                      "tag": "Untagged",
+                                      "layer": 0,
+                                      "position": [
+                                        -6.8178175E-05,
+                                        0.0049897977,
+                                        -0.00252089
+                                      ],
+                                      "rotation": [
+                                        0.6361766,
+                                        -0.0010698118,
+                                        0.002868526,
+                                        0.7715374
+                                      ],
+                                      "scale": [
+                                        1,
+                                        1,
+                                        1
+                                      ],
+                                      "components": [],
+                                      "children": []
+                                    },
+                                    {
+                                      "name": "LowerLeg.L_end",
+                                      "active": true,
+                                      "tag": "Untagged",
+                                      "layer": 0,
+                                      "position": [
+                                        1.110223E-18,
+                                        0.009278596,
+                                        -5.551115E-19
+                                      ],
+                                      "rotation": [
+                                        -2.7755576E-17,
+                                        -2.7755576E-17,
+                                        3.469447E-18,
+                                        1
+                                      ],
+                                      "scale": [
+                                        1,
+                                        1,
+                                        1
+                                      ],
+                                      "components": [],
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "UpperLeg.R",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                -0.006453566,
+                                0.000962255,
+                                -0.001825619
+                              ],
+                              "rotation": [
+                                0.97956944,
+                                -0.025574684,
+                                0.13755059,
+                                0.1444627
+                              ],
+                              "scale": [
+                                1,
+                                1.0000018,
+                                1.0000157
+                              ],
+                              "components": [],
+                              "children": [
+                                {
+                                  "name": "Leg.R",
+                                  "active": true,
+                                  "tag": "Untagged",
+                                  "layer": 0,
+                                  "position": [
+                                    5.3452848E-05,
+                                    0.0033251767,
+                                    6.2093735E-05
+                                  ],
+                                  "rotation": [
+                                    0.76738656,
+                                    -0.0016511985,
+                                    0.0025988128,
+                                    0.64117736
+                                  ],
+                                  "scale": [
+                                    0.99999994,
+                                    0.9999735,
+                                    1.0000002
+                                  ],
+                                  "components": [],
+                                  "children": []
+                                },
+                                {
+                                  "name": "LowerLeg.R",
+                                  "active": true,
+                                  "tag": "Untagged",
+                                  "layer": 0,
+                                  "position": [
+                                    -6.3329936E-10,
+                                    0.006110069,
+                                    -1.4901161E-10
+                                  ],
+                                  "rotation": [
+                                    0.27717483,
+                                    -0.00069117546,
+                                    0.00069123507,
+                                    0.960819
+                                  ],
+                                  "scale": [
+                                    1,
+                                    1,
+                                    1
+                                  ],
+                                  "components": [],
+                                  "children": [
+                                    {
+                                      "name": "LowerLeg.R",
+                                      "active": true,
+                                      "tag": "Untagged",
+                                      "layer": 0,
+                                      "position": [
+                                        4.707992E-05,
+                                        0.0049900017,
+                                        -0.0025199386
+                                      ],
+                                      "rotation": [
+                                        0.63615054,
+                                        -0.0011440553,
+                                        0.0028583151,
+                                        0.7715588
+                                      ],
+                                      "scale": [
+                                        1,
+                                        0.9999729,
+                                        1.000001
+                                      ],
+                                      "components": [],
+                                      "children": []
+                                    },
+                                    {
+                                      "name": "LowerLeg.R_end",
+                                      "active": true,
+                                      "tag": "Untagged",
+                                      "layer": 0,
+                                      "position": [
+                                        0,
+                                        0.009278596,
+                                        -5.551115E-19
+                                      ],
+                                      "rotation": [
+                                        -5.551115E-17,
+                                        2.7755576E-17,
+                                        -6.938894E-18,
+                                        1
+                                      ],
+                                      "scale": [
+                                        1,
+                                        1,
+                                        1
+                                      ],
+                                      "components": [],
+                                      "children": []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "name": "PoleTarget.L",
+                          "active": true,
+                          "tag": "Untagged",
+                          "layer": 0,
+                          "position": [
+                            0.009135231,
+                            0.010580838,
+                            0.017094882
+                          ],
+                          "rotation": [
+                            5.2839817E-37,
+                            1.1920932E-07,
+                            -4.432524E-30,
+                            1
+                          ],
+                          "scale": [
+                            1,
+                            1,
+                            1
+                          ],
+                          "components": [],
+                          "children": [
+                            {
+                              "name": "PoleTarget.L_end",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                -1.110223E-18,
+                                0.0030912077,
+                                0
+                              ],
+                              "rotation": [
+                                -4.5138983E-36,
+                                5.293956E-23,
+                                -1.0743411E-29,
+                                1
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Foot.R",
+                          "active": true,
+                          "tag": "Untagged",
+                          "layer": 0,
+                          "position": [
+                            -0.006368806,
+                            0.00030579208,
+                            0.00057013996
+                          ],
+                          "rotation": [
+                            0.00069123507,
+                            0.6960475,
+                            0.7179951,
+                            0.00069123507
+                          ],
+                          "scale": [
+                            1,
+                            1,
+                            1
+                          ],
+                          "components": [],
+                          "children": [
+                            {
+                              "name": "Foot.R",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                -2.0784139E-05,
+                                0.0031688297,
+                                0.0038344502
+                              ],
+                              "rotation": [
+                                8.1986536E-07,
+                                -0.016212914,
+                                0.9998686,
+                                2.0802693E-07
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            },
+                            {
+                              "name": "Foot.R_end",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                0,
+                                0.0032554897,
+                                0
+                              ],
+                              "rotation": [
+                                -3.469447E-18,
+                                -3.1432863E-23,
+                                -2.646978E-23,
+                                1
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "PoleTarget.R",
+                          "active": true,
+                          "tag": "Untagged",
+                          "layer": 0,
+                          "position": [
+                            -0.011009122,
+                            0.010580838,
+                            0.017094873
+                          ],
+                          "rotation": [
+                            5.284607E-37,
+                            1.1920929E-07,
+                            -4.4330495E-30,
+                            1
+                          ],
+                          "scale": [
+                            1,
+                            1,
+                            1
+                          ],
+                          "components": [],
+                          "children": [
+                            {
+                              "name": "PoleTarget.R_end",
+                              "active": true,
+                              "tag": "Untagged",
+                              "layer": 0,
+                              "position": [
+                                0,
+                                0.0030912077,
+                                0
+                              ],
+                              "rotation": [
+                                4.5138983E-36,
+                                5.293956E-23,
+                                -1.0743936E-29,
+                                1
+                              ],
+                              "scale": [
+                                1,
+                                1,
+                                1
+                              ],
+                              "components": [],
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "Hand.R",
+                  "active": true,
+                  "tag": "Untagged",
+                  "layer": 0,
+                  "position": [
+                    -0.002715637,
+                    2.3702974,
+                    -0.020994147
+                  ],
+                  "rotation": [
+                    -0.7071068,
+                    0,
+                    0,
+                    0.7071067
+                  ],
+                  "scale": [
+                    100,
+                    100,
+                    100
+                  ],
+                  "components": [],
+                  "children": []
+                },
+                {
+                  "name": "Hand.L",
+                  "active": true,
+                  "tag": "Untagged",
+                  "layer": 0,
+                  "position": [
+                    -0.002715637,
+                    2.3702974,
+                    -0.020994147
+                  ],
+                  "rotation": [
+                    -0.7071068,
+                    0,
+                    0,
+                    0.7071067
+                  ],
+                  "scale": [
+                    100,
+                    100,
+                    100
+                  ],
+                  "components": [],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Spin",
+  "sampleRate": 60,
+  "loop": true,
+  "bindings": [
+    {
+      "path": "",
+      "property": 4,
+      "keys": [
+        {
+          "t": 0,
+          "v": 0,
+          "in": 90,
+          "out": 90,
+          "i": 1
+        },
+        {
+          "t": 4,
+          "v": 360,
+          "in": 90,
+          "out": 90,
+          "i": 1
+        }
+      ]
+    }
+  ]
+}

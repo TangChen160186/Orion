@@ -1,0 +1,304 @@
+{
+  "name": "Custom Light",
+  "version": 3,
+  "shaderType": "spatial",
+  "nextNodeId": 130,
+  "properties": [
+    {
+      "name": "_BaseColor",
+      "display": "Base Color",
+      "type": "Color",
+      "float": 0,
+      "min": 0,
+      "max": 1,
+      "color": [
+        0.12,
+        0.58,
+        0.54,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_Metallic",
+      "display": "Metallic",
+      "type": "Float",
+      "float": 0.15,
+      "min": 0,
+      "max": 1,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_Smoothness",
+      "display": "Smoothness",
+      "type": "Float",
+      "float": 0.58,
+      "min": 0,
+      "max": 1,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_Bands",
+      "display": "Diffuse Bands",
+      "type": "Float",
+      "float": 4,
+      "min": 1,
+      "max": 8,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "type": "master",
+      "stage": "fragment",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 100,
+      "type": "vertex_master",
+      "stage": "vertex",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 101,
+      "type": "light_master",
+      "stage": "light",
+      "x": 960,
+      "y": 150,
+      "params": {}
+    },
+    {
+      "id": 1,
+      "type": "property",
+      "stage": "fragment",
+      "x": 40,
+      "y": 60,
+      "params": {
+        "prop": "_BaseColor"
+      }
+    },
+    {
+      "id": 2,
+      "type": "property",
+      "stage": "fragment",
+      "x": 40,
+      "y": 140,
+      "params": {
+        "prop": "_Metallic"
+      }
+    },
+    {
+      "id": 3,
+      "type": "property",
+      "stage": "fragment",
+      "x": 40,
+      "y": 220,
+      "params": {
+        "prop": "_Smoothness"
+      }
+    },
+    {
+      "id": 111,
+      "type": "light_direction",
+      "stage": "light",
+      "x": 20,
+      "y": 100,
+      "params": {}
+    },
+    {
+      "id": 114,
+      "type": "property",
+      "stage": "light",
+      "x": 20,
+      "y": 180,
+      "params": {
+        "prop": "_Bands"
+      }
+    },
+    {
+      "id": 118,
+      "type": "surface_albedo",
+      "stage": "light",
+      "x": 440,
+      "y": 220,
+      "params": {}
+    },
+    {
+      "id": 119,
+      "type": "multiply",
+      "stage": "light",
+      "x": 896,
+      "y": 56,
+      "params": {}
+    },
+    {
+      "id": 110,
+      "type": "surface_normal",
+      "stage": "light",
+      "x": 20,
+      "y": 20,
+      "params": {}
+    },
+    {
+      "id": 112,
+      "type": "dot",
+      "stage": "light",
+      "x": 200,
+      "y": -12,
+      "params": {}
+    },
+    {
+      "id": 113,
+      "type": "saturate",
+      "stage": "light",
+      "x": 364,
+      "y": -76,
+      "params": {}
+    },
+    {
+      "id": 115,
+      "type": "multiply",
+      "stage": "light",
+      "x": 472,
+      "y": 36,
+      "params": {}
+    },
+    {
+      "id": 116,
+      "type": "floor",
+      "stage": "light",
+      "x": 632,
+      "y": -20,
+      "params": {}
+    },
+    {
+      "id": 117,
+      "type": "divide",
+      "stage": "light",
+      "x": 676,
+      "y": 108,
+      "params": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    },
+    {
+      "from": 2,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 2
+    },
+    {
+      "from": 3,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 3
+    },
+    {
+      "from": 110,
+      "fromPort": 0,
+      "to": 112,
+      "toPort": 0
+    },
+    {
+      "from": 111,
+      "fromPort": 0,
+      "to": 112,
+      "toPort": 1
+    },
+    {
+      "from": 112,
+      "fromPort": 0,
+      "to": 113,
+      "toPort": 0
+    },
+    {
+      "from": 113,
+      "fromPort": 0,
+      "to": 115,
+      "toPort": 0
+    },
+    {
+      "from": 114,
+      "fromPort": 0,
+      "to": 115,
+      "toPort": 1
+    },
+    {
+      "from": 115,
+      "fromPort": 0,
+      "to": 116,
+      "toPort": 0
+    },
+    {
+      "from": 116,
+      "fromPort": 0,
+      "to": 117,
+      "toPort": 0
+    },
+    {
+      "from": 114,
+      "fromPort": 0,
+      "to": 117,
+      "toPort": 1
+    },
+    {
+      "from": 118,
+      "fromPort": 0,
+      "to": 119,
+      "toPort": 0
+    },
+    {
+      "from": 117,
+      "fromPort": 0,
+      "to": 119,
+      "toPort": 1
+    },
+    {
+      "from": 119,
+      "fromPort": 0,
+      "to": 101,
+      "toPort": 0
+    }
+  ]
+}

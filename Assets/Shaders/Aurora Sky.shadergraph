@@ -1,0 +1,549 @@
+{
+  "name": "Aurora Sky",
+  "version": 4,
+  "shaderType": "sky",
+  "nextNodeId": 48,
+  "properties": [],
+  "nodes": [
+    {
+      "id": 0,
+      "type": "sky_master",
+      "stage": "fragment",
+      "x": 1020,
+      "y": 140,
+      "params": {}
+    },
+    {
+      "id": 1,
+      "type": "sky_direction",
+      "stage": "fragment",
+      "x": 0,
+      "y": 0,
+      "params": {}
+    },
+    {
+      "id": 2,
+      "type": "split",
+      "stage": "fragment",
+      "x": 140,
+      "y": 0,
+      "params": {}
+    },
+    {
+      "id": 3,
+      "type": "time",
+      "stage": "fragment",
+      "x": 0,
+      "y": 420,
+      "params": {}
+    },
+    {
+      "id": 4,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 0,
+      "y": 120,
+      "params": {
+        "value": 0.15
+      }
+    },
+    {
+      "id": 5,
+      "type": "add",
+      "stage": "fragment",
+      "x": 280,
+      "y": 20,
+      "params": {}
+    },
+    {
+      "id": 6,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 280,
+      "y": 120,
+      "params": {
+        "value": 1.4
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 400,
+      "y": 20,
+      "params": {}
+    },
+    {
+      "id": 8,
+      "type": "saturate",
+      "stage": "fragment",
+      "x": 520,
+      "y": 20,
+      "params": {}
+    },
+    {
+      "id": 9,
+      "type": "const_vec3",
+      "stage": "fragment",
+      "x": 520,
+      "y": 140,
+      "params": {
+        "x": 0.95,
+        "y": 0.42,
+        "z": 0.22
+      }
+    },
+    {
+      "id": 10,
+      "type": "const_vec3",
+      "stage": "fragment",
+      "x": 520,
+      "y": 240,
+      "params": {
+        "x": 0.03,
+        "y": 0.08,
+        "z": 0.28
+      }
+    },
+    {
+      "id": 11,
+      "type": "lerp",
+      "stage": "fragment",
+      "x": 680,
+      "y": 160,
+      "params": {}
+    },
+    {
+      "id": 12,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 140,
+      "y": 160,
+      "params": {
+        "value": 5.0
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 280,
+      "y": 180,
+      "params": {}
+    },
+    {
+      "id": 14,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 140,
+      "y": 260,
+      "params": {
+        "value": 2.5
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 280,
+      "y": 280,
+      "params": {}
+    },
+    {
+      "id": 16,
+      "type": "add",
+      "stage": "fragment",
+      "x": 400,
+      "y": 220,
+      "params": {}
+    },
+    {
+      "id": 17,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 140,
+      "y": 520,
+      "params": {
+        "value": 0.6
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 280,
+      "y": 420,
+      "params": {}
+    },
+    {
+      "id": 19,
+      "type": "add",
+      "stage": "fragment",
+      "x": 520,
+      "y": 320,
+      "params": {}
+    },
+    {
+      "id": 20,
+      "type": "sin",
+      "stage": "fragment",
+      "x": 640,
+      "y": 320,
+      "params": {}
+    },
+    {
+      "id": 21,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 520,
+      "y": 420,
+      "params": {
+        "value": 0.5
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 720,
+      "y": 360,
+      "params": {}
+    },
+    {
+      "id": 23,
+      "type": "add",
+      "stage": "fragment",
+      "x": 820,
+      "y": 360,
+      "params": {}
+    },
+    {
+      "id": 24,
+      "type": "saturate",
+      "stage": "fragment",
+      "x": 900,
+      "y": 360,
+      "params": {}
+    },
+    {
+      "id": 25,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 820,
+      "y": 460,
+      "params": {
+        "value": 3.0
+      }
+    },
+    {
+      "id": 26,
+      "type": "power",
+      "stage": "fragment",
+      "x": 980,
+      "y": 360,
+      "params": {}
+    },
+    {
+      "id": 27,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 280,
+      "y": 40,
+      "params": {
+        "value": 2.2
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 420,
+      "y": 100,
+      "params": {}
+    },
+    {
+      "id": 29,
+      "type": "saturate",
+      "stage": "fragment",
+      "x": 540,
+      "y": 100,
+      "params": {}
+    },
+    {
+      "id": 30,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 1100,
+      "y": 220,
+      "params": {}
+    },
+    {
+      "id": 31,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 1100,
+      "y": 320,
+      "params": {
+        "value": 0.6
+      }
+    },
+    {
+      "id": 32,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 1200,
+      "y": 240,
+      "params": {}
+    },
+    {
+      "id": 33,
+      "type": "const_vec3",
+      "stage": "fragment",
+      "x": 1200,
+      "y": 350,
+      "params": {
+        "x": 0.1,
+        "y": 0.86,
+        "z": 0.45
+      }
+    },
+    {
+      "id": 34,
+      "type": "lerp",
+      "stage": "fragment",
+      "x": 1380,
+      "y": 180,
+      "params": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "fromPort": 0,
+      "to": 2,
+      "toPort": 0
+    },
+    {
+      "from": 2,
+      "fromPort": 1,
+      "to": 5,
+      "toPort": 0
+    },
+    {
+      "from": 4,
+      "fromPort": 0,
+      "to": 5,
+      "toPort": 1
+    },
+    {
+      "from": 5,
+      "fromPort": 0,
+      "to": 7,
+      "toPort": 0
+    },
+    {
+      "from": 6,
+      "fromPort": 0,
+      "to": 7,
+      "toPort": 1
+    },
+    {
+      "from": 7,
+      "fromPort": 0,
+      "to": 8,
+      "toPort": 0
+    },
+    {
+      "from": 9,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 0
+    },
+    {
+      "from": 10,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 1
+    },
+    {
+      "from": 8,
+      "fromPort": 0,
+      "to": 11,
+      "toPort": 2
+    },
+    {
+      "from": 2,
+      "fromPort": 0,
+      "to": 13,
+      "toPort": 0
+    },
+    {
+      "from": 12,
+      "fromPort": 0,
+      "to": 13,
+      "toPort": 1
+    },
+    {
+      "from": 2,
+      "fromPort": 2,
+      "to": 15,
+      "toPort": 0
+    },
+    {
+      "from": 14,
+      "fromPort": 0,
+      "to": 15,
+      "toPort": 1
+    },
+    {
+      "from": 13,
+      "fromPort": 0,
+      "to": 16,
+      "toPort": 0
+    },
+    {
+      "from": 15,
+      "fromPort": 0,
+      "to": 16,
+      "toPort": 1
+    },
+    {
+      "from": 3,
+      "fromPort": 0,
+      "to": 18,
+      "toPort": 0
+    },
+    {
+      "from": 17,
+      "fromPort": 0,
+      "to": 18,
+      "toPort": 1
+    },
+    {
+      "from": 16,
+      "fromPort": 0,
+      "to": 19,
+      "toPort": 0
+    },
+    {
+      "from": 18,
+      "fromPort": 0,
+      "to": 19,
+      "toPort": 1
+    },
+    {
+      "from": 19,
+      "fromPort": 0,
+      "to": 20,
+      "toPort": 0
+    },
+    {
+      "from": 20,
+      "fromPort": 0,
+      "to": 22,
+      "toPort": 0
+    },
+    {
+      "from": 21,
+      "fromPort": 0,
+      "to": 22,
+      "toPort": 1
+    },
+    {
+      "from": 22,
+      "fromPort": 0,
+      "to": 23,
+      "toPort": 0
+    },
+    {
+      "from": 21,
+      "fromPort": 0,
+      "to": 23,
+      "toPort": 1
+    },
+    {
+      "from": 23,
+      "fromPort": 0,
+      "to": 24,
+      "toPort": 0
+    },
+    {
+      "from": 24,
+      "fromPort": 0,
+      "to": 26,
+      "toPort": 0
+    },
+    {
+      "from": 25,
+      "fromPort": 0,
+      "to": 26,
+      "toPort": 1
+    },
+    {
+      "from": 2,
+      "fromPort": 1,
+      "to": 28,
+      "toPort": 0
+    },
+    {
+      "from": 27,
+      "fromPort": 0,
+      "to": 28,
+      "toPort": 1
+    },
+    {
+      "from": 28,
+      "fromPort": 0,
+      "to": 29,
+      "toPort": 0
+    },
+    {
+      "from": 26,
+      "fromPort": 0,
+      "to": 30,
+      "toPort": 0
+    },
+    {
+      "from": 29,
+      "fromPort": 0,
+      "to": 30,
+      "toPort": 1
+    },
+    {
+      "from": 30,
+      "fromPort": 0,
+      "to": 32,
+      "toPort": 0
+    },
+    {
+      "from": 31,
+      "fromPort": 0,
+      "to": 32,
+      "toPort": 1
+    },
+    {
+      "from": 11,
+      "fromPort": 0,
+      "to": 34,
+      "toPort": 0
+    },
+    {
+      "from": 33,
+      "fromPort": 0,
+      "to": 34,
+      "toPort": 1
+    },
+    {
+      "from": 32,
+      "fromPort": 0,
+      "to": 34,
+      "toPort": 2
+    },
+    {
+      "from": 34,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    }
+  ]
+}

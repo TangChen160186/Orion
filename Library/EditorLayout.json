@@ -1,0 +1,109 @@
+{
+  "projectFolder": "Assets/Scenes",
+  "tool": 0,
+  "pivotCenter": true,
+  "localSpace": true,
+  "grid": true,
+  "shadows": true,
+  "ssao": true,
+  "bloom": true,
+  "gizmos": true,
+  "selectionPath": "Material Showcase/Ball Green Plastic",
+  "animClipGuid": "",
+  "animTargetPath": "",
+  "graphGuid": "e8dab194ff764f1885808cde161af107",
+  "animSelectedBinding": 1,
+  "animTime": 2.15,
+  "hiddenLayers": [],
+  "dock": {
+    "root": {
+      "type": "split",
+      "dir": "h",
+      "ratio": 0.162,
+      "a": {
+        "type": "stack",
+        "active": "hierarchy",
+        "tabs": [
+          "hierarchy"
+        ]
+      },
+      "b": {
+        "type": "split",
+        "dir": "v",
+        "ratio": 0.7019608,
+        "a": {
+          "type": "split",
+          "dir": "h",
+          "ratio": 0.6253382,
+          "a": {
+            "type": "stack",
+            "active": "scene",
+            "tabs": [
+              "scene",
+              "game"
+            ]
+          },
+          "b": {
+            "type": "stack",
+            "active": "inspector",
+            "tabs": [
+              "inspector"
+            ]
+          }
+        },
+        "b": {
+          "type": "stack",
+          "active": "project",
+          "tabs": [
+            "project",
+            "console"
+          ]
+        }
+      }
+    },
+    "floats": [],
+    "lastPlace": {
+      "debugger": {
+        "floating": false,
+        "solo": false,
+        "tabs": [
+          "animation",
+          "shadergraph"
+        ],
+        "index": 2
+      },
+      "shadergraph": {
+        "floating": false,
+        "solo": false,
+        "tabs": [
+          "animation"
+        ],
+        "index": 1
+      },
+      "animation": {
+        "floating": false,
+        "solo": true,
+        "tabs": [
+          "project",
+          "console"
+        ],
+        "dir": "h",
+        "ratio": 0.38257977,
+        "wasA": false
+      }
+    }
+  },
+  "camPos": [
+    -0.4591201,
+    17.022926,
+    -23.601566
+  ],
+  "camTarget": [
+    0.4491346,
+    1.6777725,
+    9.748821
+  ],
+  "camYaw": 1.559991,
+  "camPitch": 24.700006,
+  "camDist": 36.72257
+}

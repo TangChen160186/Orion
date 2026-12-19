@@ -1,0 +1,33 @@
+{
+  "name": "Glass",
+  "shader": "Standard",
+  "albedoColor": [
+    0.62,
+    0.84,
+    0.95,
+    0.32
+  ],
+  "metallic": 0,
+  "smoothness": 0.96,
+  "emissionColor": [
+    0,
+    0,
+    0
+  ],
+  "emissionIntensity": 0,
+  "normalScale": 1,
+  "occlusionStrength": 1,
+  "tiling": [
+    1,
+    1
+  ],
+  "offset": [
+    0,
+    0
+  ],
+  "albedoMap": "87f4eb6796e041eb8e2da7a2aace3e9e",
+  "normalMap": "",
+  "ormMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

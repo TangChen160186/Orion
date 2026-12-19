@@ -1,0 +1,79 @@
+{
+  "name": "Custom Function",
+  "version": 4,
+  "shaderType": "spatial",
+  "nextNodeId": 12,
+  "properties": [],
+  "nodes": [
+    {
+      "id": 0,
+      "type": "master",
+      "stage": "fragment",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 100,
+      "type": "vertex_master",
+      "stage": "vertex",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 101,
+      "type": "light_master",
+      "stage": "light",
+      "x": 960,
+      "y": 150,
+      "params": {}
+    },
+    {
+      "id": 1,
+      "type": "uv",
+      "stage": "fragment",
+      "x": 40,
+      "y": 60,
+      "params": {}
+    },
+    {
+      "id": 2,
+      "type": "time",
+      "stage": "fragment",
+      "x": 40,
+      "y": 180,
+      "params": {}
+    },
+    {
+      "id": 3,
+      "type": "custom_function",
+      "stage": "fragment",
+      "x": 300,
+      "y": 100,
+      "params": {
+        "code": "let d = length(a.xy - vec2f(0.5, 0.5));\nlet ring = abs(fract(d * 6.0 + b.x) - 0.5) * 2.0;\nlet stripes = smoothstep(0.15, 0.55, ring);\nlet col = mix(vec3f(0.08, 0.12, 0.40), vec3f(0.95, 0.55, 0.15), stripes);\nreturn vec4f(col, 1.0);"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "fromPort": 0,
+      "to": 3,
+      "toPort": 0
+    },
+    {
+      "from": 2,
+      "fromPort": 0,
+      "to": 3,
+      "toPort": 1
+    },
+    {
+      "from": 3,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    }
+  ]
+}

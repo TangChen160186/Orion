@@ -1,0 +1,35 @@
+{
+  "name": "Studio Floor",
+  "shader": "Standard",
+  "renderingMode": "Opaque",
+  "albedoColor": [
+    0.115,
+    0.125,
+    0.145,
+    1.0
+  ],
+  "metallic": 0.25,
+  "smoothness": 0.58,
+  "emissionColor": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "emissionIntensity": 0.0,
+  "normalScale": 1.0,
+  "occlusionStrength": 1.0,
+  "tiling": [
+    1.0,
+    1.0
+  ],
+  "offset": [
+    0.0,
+    0.0
+  ],
+  "albedoMap": "",
+  "normalMap": "",
+  "ormMap": "",
+  "emissiveMap": "",
+  "alphaCutoff": 0.5,
+  "doubleSided": false
+}

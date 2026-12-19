@@ -1,0 +1,47 @@
+{
+  "name": "New Animator Controller",
+  "defaultState": "Idle",
+  "parameters": [
+    {
+      "name": "Speed",
+      "type": "float",
+      "default": 0
+    }
+  ],
+  "states": [
+    {
+      "name": "Idle",
+      "motion": {
+        "type": "clip",
+        "clipGuid": "5f516b9fd62b41cb9b3b35a3a1069dd8"
+      },
+      "speed": 1,
+      "loop": true,
+      "x": 141,
+      "y": 172
+    },
+    {
+      "name": "New State",
+      "motion": {
+        "type": "clip",
+        "clipGuid": ""
+      },
+      "speed": 1,
+      "loop": true,
+      "x": 293,
+      "y": 184
+    }
+  ],
+  "transitions": [
+    {
+      "from": "Idle",
+      "to": "New State",
+      "duration": 0.15
+    },
+    {
+      "from": "New State",
+      "to": "Idle",
+      "duration": 0.15
+    }
+  ]
+}

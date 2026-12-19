@@ -1,0 +1,381 @@
+{
+  "name": "Unshaded Hologram",
+  "version": 3,
+  "shaderType": "spatial",
+  "nextNodeId": 60,
+  "renderModes": [
+    "unshaded",
+    "blend_add",
+    "cull_disabled"
+  ],
+  "properties": [
+    {
+      "name": "_Color",
+      "display": "Color",
+      "type": "Color",
+      "float": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "color": [
+        0.16,
+        0.82,
+        1.0,
+        1.0
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_Intensity",
+      "display": "Intensity",
+      "type": "Float",
+      "float": 2.4,
+      "min": 0.0,
+      "max": 8.0,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_ScanSpeed",
+      "display": "Scan Speed",
+      "type": "Float",
+      "float": 3.0,
+      "min": 0.0,
+      "max": 12.0,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "_ScanDensity",
+      "display": "Scan Density",
+      "type": "Float",
+      "float": 26.0,
+      "min": 1.0,
+      "max": 80.0,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        0,
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "type": "master",
+      "stage": "fragment",
+      "x": 620,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 100,
+      "type": "vertex_master",
+      "stage": "vertex",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 101,
+      "type": "light_master",
+      "stage": "light",
+      "x": 520,
+      "y": 120,
+      "params": {}
+    },
+    {
+      "id": 10,
+      "type": "property",
+      "stage": "fragment",
+      "x": 20,
+      "y": 60,
+      "params": {
+        "prop": "_Color"
+      }
+    },
+    {
+      "id": 11,
+      "type": "property",
+      "stage": "fragment",
+      "x": 20,
+      "y": 140,
+      "params": {
+        "prop": "_Intensity"
+      }
+    },
+    {
+      "id": 12,
+      "type": "property",
+      "stage": "fragment",
+      "x": 20,
+      "y": 220,
+      "params": {
+        "prop": "_ScanSpeed"
+      }
+    },
+    {
+      "id": 13,
+      "type": "property",
+      "stage": "fragment",
+      "x": 20,
+      "y": 300,
+      "params": {
+        "prop": "_ScanDensity"
+      }
+    },
+    {
+      "id": 20,
+      "type": "uv",
+      "stage": "fragment",
+      "x": 20,
+      "y": 380,
+      "params": {}
+    },
+    {
+      "id": 21,
+      "type": "split",
+      "stage": "fragment",
+      "x": 170,
+      "y": 380,
+      "params": {}
+    },
+    {
+      "id": 22,
+      "type": "time",
+      "stage": "fragment",
+      "x": 20,
+      "y": 470,
+      "params": {}
+    },
+    {
+      "id": 23,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 170,
+      "y": 220,
+      "params": {}
+    },
+    {
+      "id": 24,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 330,
+      "y": 330,
+      "params": {}
+    },
+    {
+      "id": 25,
+      "type": "add",
+      "stage": "fragment",
+      "x": 460,
+      "y": 300,
+      "params": {}
+    },
+    {
+      "id": 26,
+      "type": "fract",
+      "stage": "fragment",
+      "x": 570,
+      "y": 300,
+      "params": {}
+    },
+    {
+      "id": 27,
+      "type": "sin",
+      "stage": "fragment",
+      "x": 660,
+      "y": 360,
+      "params": {}
+    },
+    {
+      "id": 29,
+      "type": "const_float",
+      "stage": "fragment",
+      "x": 570,
+      "y": 420,
+      "params": {
+        "value": 0.5
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 760,
+      "y": 380,
+      "params": {}
+    },
+    {
+      "id": 30,
+      "type": "add",
+      "stage": "fragment",
+      "x": 860,
+      "y": 400,
+      "params": {}
+    },
+    {
+      "id": 31,
+      "type": "saturate",
+      "stage": "fragment",
+      "x": 960,
+      "y": 400,
+      "params": {}
+    },
+    {
+      "id": 32,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 1060,
+      "y": 400,
+      "params": {}
+    },
+    {
+      "id": 33,
+      "type": "multiply",
+      "stage": "fragment",
+      "x": 1180,
+      "y": 220,
+      "params": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": 20,
+      "fromPort": 0,
+      "to": 21,
+      "toPort": 0
+    },
+    {
+      "from": 22,
+      "fromPort": 0,
+      "to": 23,
+      "toPort": 0
+    },
+    {
+      "from": 12,
+      "fromPort": 0,
+      "to": 23,
+      "toPort": 1
+    },
+    {
+      "from": 21,
+      "fromPort": 1,
+      "to": 24,
+      "toPort": 0
+    },
+    {
+      "from": 13,
+      "fromPort": 0,
+      "to": 24,
+      "toPort": 1
+    },
+    {
+      "from": 23,
+      "fromPort": 0,
+      "to": 25,
+      "toPort": 0
+    },
+    {
+      "from": 24,
+      "fromPort": 0,
+      "to": 25,
+      "toPort": 1
+    },
+    {
+      "from": 25,
+      "fromPort": 0,
+      "to": 26,
+      "toPort": 0
+    },
+    {
+      "from": 26,
+      "fromPort": 0,
+      "to": 27,
+      "toPort": 0
+    },
+    {
+      "from": 27,
+      "fromPort": 0,
+      "to": 28,
+      "toPort": 0
+    },
+    {
+      "from": 29,
+      "fromPort": 0,
+      "to": 28,
+      "toPort": 1
+    },
+    {
+      "from": 28,
+      "fromPort": 0,
+      "to": 30,
+      "toPort": 0
+    },
+    {
+      "from": 29,
+      "fromPort": 0,
+      "to": 30,
+      "toPort": 1
+    },
+    {
+      "from": 30,
+      "fromPort": 0,
+      "to": 31,
+      "toPort": 0
+    },
+    {
+      "from": 31,
+      "fromPort": 0,
+      "to": 32,
+      "toPort": 0
+    },
+    {
+      "from": 11,
+      "fromPort": 0,
+      "to": 32,
+      "toPort": 1
+    },
+    {
+      "from": 10,
+      "fromPort": 0,
+      "to": 33,
+      "toPort": 0
+    },
+    {
+      "from": 32,
+      "fromPort": 0,
+      "to": 33,
+      "toPort": 1
+    },
+    {
+      "from": 33,
+      "fromPort": 0,
+      "to": 0,
+      "toPort": 0
+    }
+  ]
+}
